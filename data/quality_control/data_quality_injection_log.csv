@@ -1,0 +1,184 @@
+dataset,record_id,issue_type,original_value,corrupted_value
+Customers,CUST00263,Missing customer name,Turvi Sachdev,
+Customers,CUST01641,Missing customer name,Samuel Devi,
+Customers,CUST01810,Missing customer name,Shivani Rajagopalan,
+Customers,CUST00614,Missing customer name,Brijesh Mani,
+Customers,CUST00548,Missing customer name,Zilmil Mander,
+Customers,CUST01396,Missing customer name,Bahadurjit Uppal,
+Customers,CUST01611,Missing customer name,Kashvi Dugal,
+Customers,CUST01472,Missing customer name,Girish Bhatt,
+Customers,CUST01214,Missing customer name,Udant Sha,
+Customers,CUST00249,Missing customer name,Raksha Buch,
+Customers,CUST00451,Missing region,North,
+Customers,CUST00081,Missing region,Central,
+Customers,CUST01287,Missing region,South,
+Customers,CUST00786,Missing region,East,
+Customers,CUST01728,Missing region,East,
+Customers,CUST00207,Missing region,North,
+Customers,CUST00001,Missing region,South,
+Customers,CUST01049,Missing region,North,
+Customers,CUST00760,Missing region,West,
+Customers,CUST00651,Missing region,Central,
+Customers,CUST01345,Invalid gender,Male,Unknown
+Customers,CUST01658,Invalid gender,Female,Unknown
+Customers,CUST00996,Invalid gender,Female,Unknown
+Customers,CUST00113,Invalid gender,Female,Unknown
+Customers,CUST00573,Invalid gender,Female,Unknown
+Customers,CUST00249,Missing registration date,2025-10-23,
+Customers,CUST01186,Missing registration date,2019-08-02,
+Customers,CUST00386,Missing registration date,2022-12-29,
+Customers,CUST00835,Missing registration date,2025-08-03,
+Customers,CUST00522,Missing registration date,2022-09-07,
+Customers,CUST00004,Duplicate customer ID,CUST00004,CUST01985
+Customers,CUST01659,Duplicate customer ID,CUST01659,CUST01822
+Customers,CUST01543,Duplicate customer ID,CUST01543,CUST00254
+Customers,CUST01805,Duplicate customer ID,CUST01805,CUST01043
+Customers,CUST00783,Duplicate customer ID,CUST00783,CUST00280
+Customers,CUST00562,Duplicate customer ID,CUST00562,CUST00373
+Customers,CUST00202,Duplicate customer ID,CUST00202,CUST00350
+Customers,CUST00768,Duplicate customer ID,CUST00768,CUST00589
+Customers,CUST01721,Duplicate customer ID,CUST01721,CUST00231
+Customers,CUST00224,Duplicate customer ID,CUST00224,CUST00461
+Policies,POL02748,Missing customer ID,CUST00757,
+Policies,POL02917,Missing customer ID,CUST01534,
+Policies,POL00677,Missing customer ID,CUST00682,
+Policies,POL02364,Missing customer ID,CUST01159,
+Policies,POL01527,Missing customer ID,CUST01410,
+Policies,POL00253,Missing customer ID,CUST00254,
+Policies,POL00320,Missing customer ID,CUST01293,
+Policies,POL00105,Missing customer ID,CUST00192,
+Policies,POL00521,Invalid customer reference,CUST00909,CUST99999
+Policies,POL01003,Invalid customer reference,CUST01396,CUST99999
+Policies,POL00733,Invalid customer reference,CUST01991,CUST99999
+Policies,POL00798,Invalid customer reference,CUST01315,CUST99999
+Policies,POL00648,Invalid customer reference,CUST01914,CUST99999
+Policies,POL02955,Invalid customer reference,CUST00192,CUST99999
+Policies,POL00496,Invalid customer reference,CUST01347,CUST99999
+Policies,POL00891,Invalid customer reference,CUST00134,CUST99999
+Policies,POL02331,Invalid customer reference,CUST00643,CUST99999
+Policies,POL02367,Invalid customer reference,CUST00847,CUST99999
+Policies,POL02612,Negative premium,7906.99,-7906.99
+Policies,POL02793,Negative premium,34477.06,-34477.06
+Policies,POL00557,Negative premium,42748.33,-42748.33
+Policies,POL02936,Negative premium,80108.55,-80108.55
+Policies,POL02213,Negative premium,21214.59,-21214.59
+Policies,POL01289,Invalid policy status,Expired,Unknown
+Policies,POL02078,Invalid policy status,Cancelled,Unknown
+Policies,POL00494,Invalid policy status,Expired,Unknown
+Policies,POL01160,Invalid policy status,Active,Unknown
+Policies,POL00765,Invalid policy status,Active,Unknown
+Policies,POL02028,Policy end date before start date,2024-07-03,2023-06-04
+Policies,POL00957,Policy end date before start date,2025-02-22,2024-01-24
+Policies,POL01299,Policy end date before start date,2023-10-26,2022-09-26
+Policies,POL00149,Policy end date before start date,2024-07-19,2023-06-20
+Policies,POL00705,Policy end date before start date,2024-11-22,2023-10-24
+Policies,POL00564,Duplicate policy ID,POL00564,POL00346
+Policies,POL00410,Duplicate policy ID,POL00410,POL02458
+Policies,POL02922,Duplicate policy ID,POL02922,POL02379
+Policies,POL01101,Duplicate policy ID,POL01101,POL01392
+Policies,POL02530,Duplicate policy ID,POL02530,POL00917
+Policies,POL00348,Duplicate policy ID,POL00348,POL02797
+Policies,POL01608,Duplicate policy ID,POL01608,POL00582
+Policies,POL00382,Duplicate policy ID,POL00382,POL00377
+Policies,POL00215,Duplicate policy ID,POL00215,POL00001
+Policies,POL02828,Duplicate policy ID,POL02828,POL01347
+Claims,CLM03928,Missing policy ID,POL02385,
+Claims,CLM04116,Missing policy ID,POL00767,
+Claims,CLM02435,Missing policy ID,POL01242,
+Claims,CLM01468,Missing policy ID,POL00633,
+Claims,CLM04426,Missing policy ID,POL02425,
+Claims,CLM00728,Missing policy ID,POL01895,
+Claims,CLM02403,Missing policy ID,POL00051,
+Claims,CLM02022,Missing policy ID,POL01852,
+Claims,CLM02652,Invalid policy reference,POL02525,POL99999
+Claims,CLM00988,Invalid policy reference,POL01142,POL99999
+Claims,CLM02496,Invalid policy reference,POL02401,POL99999
+Claims,CLM01001,Invalid policy reference,POL01808,POL99999
+Claims,CLM04678,Invalid policy reference,POL01805,POL99999
+Claims,CLM03837,Invalid policy reference,POL00437,POL99999
+Claims,CLM04968,Invalid policy reference,POL00394,POL99999
+Claims,CLM04402,Invalid policy reference,POL01446,POL99999
+Claims,CLM00711,Invalid policy reference,POL02109,POL99999
+Claims,CLM03978,Invalid policy reference,POL02224,POL99999
+Claims,CLM03331,Customer-policy mismatch,CUST01339,CUST99998
+Claims,CLM01979,Customer-policy mismatch,CUST00455,CUST99998
+Claims,CLM00177,Customer-policy mismatch,CUST00560,CUST99998
+Claims,CLM00870,Customer-policy mismatch,CUST00885,CUST99998
+Claims,CLM04871,Customer-policy mismatch,CUST00345,CUST99998
+Claims,CLM00841,Customer-policy mismatch,CUST00943,CUST99998
+Claims,CLM00885,Negative claim amount,110888.07,-110888.07
+Claims,CLM02850,Negative claim amount,37121.24,-37121.24
+Claims,CLM02264,Negative claim amount,289814.03,-289814.03
+Claims,CLM01713,Negative claim amount,576127.63,-576127.63
+Claims,CLM00934,Negative claim amount,5340.63,-5340.63
+Claims,CLM03564,Negative claim amount,74708.39,-74708.39
+Claims,CLM03653,Negative claim amount,30548.96,-30548.96
+Claims,CLM00425,Negative claim amount,113303.14,-113303.14
+Claims,CLM00642,Negative claim amount,321912.84,-321912.84
+Claims,CLM02396,Negative claim amount,19563.3,-19563.3
+Claims,CLM00899,Invalid claim status,Approved,Unknown
+Claims,CLM00011,Invalid claim status,Settled,Unknown
+Claims,CLM02472,Invalid claim status,Settled,Unknown
+Claims,CLM04587,Invalid claim status,Approved,Unknown
+Claims,CLM04275,Invalid claim status,Approved,Unknown
+Claims,CLM01124,Invalid claim status,Approved,Unknown
+Claims,CLM00225,Invalid claim status,Settled,Unknown
+Claims,CLM03330,Invalid claim status,Settled,Unknown
+Claims,CLM02150,Settlement date before claim date,2023-10-25,2023-07-21
+Claims,CLM02851,Settlement date before claim date,,2024-01-09
+Claims,CLM03117,Settlement date before claim date,2025-09-24,2025-08-05
+Claims,CLM01194,Settlement date before claim date,2023-04-07,2023-02-18
+Claims,CLM00244,Settlement date before claim date,,2025-11-13
+Claims,CLM04638,Settled claim missing settlement date,2024-06-11,
+Claims,CLM00200,Settled claim missing settlement date,2023-12-07,
+Claims,CLM04539,Settled claim missing settlement date,2024-12-17,
+Claims,CLM04037,Settled claim missing settlement date,2024-04-07,
+Claims,CLM01448,Settled claim missing settlement date,2025-12-31,
+Claims,CLM01550,Non-settled claim has settlement date,,2025-07-31
+Claims,CLM04569,Non-settled claim has settlement date,,2025-02-13
+Claims,CLM01670,Non-settled claim has settlement date,,2024-10-13
+Claims,CLM03989,Non-settled claim has settlement date,,2025-03-07
+Claims,CLM03346,Non-settled claim has settlement date,,2024-10-19
+Claims,CLM01189,Duplicate claim ID,CLM01189,CLM03488
+Claims,CLM04614,Duplicate claim ID,CLM04614,CLM03643
+Claims,CLM01676,Duplicate claim ID,CLM01676,CLM00588
+Claims,CLM04997,Duplicate claim ID,CLM04997,CLM01167
+Claims,CLM03733,Duplicate claim ID,CLM03733,CLM03802
+Claims,CLM01072,Duplicate claim ID,CLM01072,CLM02547
+Claims,CLM03058,Duplicate claim ID,CLM03058,CLM02221
+Claims,CLM01035,Duplicate claim ID,CLM01035,CLM00156
+Claims,CLM00421,Duplicate claim ID,CLM00421,CLM00795
+Claims,CLM02584,Duplicate claim ID,CLM02584,CLM01871
+Claims,CLM03103,Duplicate claim ID,CLM03103,CLM00179
+Claims,CLM02874,Duplicate claim ID,CLM02874,CLM02853
+Claims,CLM03376,Duplicate claim ID,CLM03376,CLM04724
+Claims,CLM03804,Duplicate claim ID,CLM03804,CLM03691
+Claims,CLM00775,Duplicate claim ID,CLM00775,CLM01071
+Payments,PAY02632,Invalid claim reference,CLM02895,CLM99999
+Payments,PAY01656,Invalid claim reference,CLM01839,CLM99999
+Payments,PAY02033,Invalid claim reference,CLM02248,CLM99999
+Payments,PAY01353,Invalid claim reference,CLM01517,CLM99999
+Payments,PAY02536,Invalid claim reference,CLM02787,CLM99999
+Payments,PAY03725,Invalid claim reference,CLM04071,CLM99999
+Payments,PAY00357,Invalid claim reference,CLM00390,CLM99999
+Payments,PAY03754,Invalid claim reference,CLM04099,CLM99999
+Payments,PAY01620,Negative payment amount,36723.6,-36723.6
+Payments,PAY00134,Negative payment amount,20794.21,-20794.21
+Payments,PAY03245,Negative payment amount,430663.59,-430663.59
+Payments,PAY04556,Negative payment amount,84800.44,-84800.44
+Payments,PAY03485,Negative payment amount,69517.63,-69517.63
+Payments,PAY04490,Invalid payment status,Completed,Unknown
+Payments,PAY04175,Invalid payment status,Completed,Unknown
+Payments,PAY03872,Invalid payment status,Completed,Unknown
+Payments,PAY04515,Invalid payment status,Completed,Unknown
+Payments,PAY03580,Invalid payment status,Completed,Unknown
+Payments,PAY00949,Duplicate payment ID,PAY00949,PAY00115
+Payments,PAY01499,Duplicate payment ID,PAY01499,PAY01160
+Payments,PAY00498,Duplicate payment ID,PAY00498,PAY03306
+Payments,PAY01118,Duplicate payment ID,PAY01118,PAY00757
+Payments,PAY01155,Duplicate payment ID,PAY01155,PAY03512
+Payments,PAY04450,Duplicate payment ID,PAY04450,PAY03197
+Payments,PAY02824,Duplicate payment ID,PAY02824,PAY04260
+Payments,PAY02367,Duplicate payment ID,PAY02367,PAY02095
+Payments,PAY00370,Duplicate payment ID,PAY00370,PAY02620
+Payments,PAY02197,Duplicate payment ID,PAY02197,PAY03306
