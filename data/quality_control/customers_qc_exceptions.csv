@@ -1,40 +1,40 @@
-customer_id,customer_name,gender,date_of_birth,city,region,customer_segment,registration_date,issue_type,customer_id_valid,customer_name_valid,gender_valid,region_valid,registration_date_valid,customer_record_valid
-CUST00231,Harita Randhawa,Female,1959-02-21,Hyderabad,South,Premium,2018-06-21,DUPLICATE_CUSTOMER_ID,,,,,,
-CUST00254,Yashawini Raghavan,Male,1994-02-09,Jaipur,North,Premium,2022-06-12,DUPLICATE_CUSTOMER_ID,,,,,,
-CUST00280,Dipta Goel,Male,1984-05-13,Bhopal,Central,Premium,2024-06-01,DUPLICATE_CUSTOMER_ID,,,,,,
-CUST00350,Tarak Kaul,Male,1963-06-01,Delhi,North,Standard,2024-10-29,DUPLICATE_CUSTOMER_ID,,,,,,
-CUST00373,Hemani Rastogi,Other,1971-10-12,Bhopal,Central,Standard,2019-11-26,DUPLICATE_CUSTOMER_ID,,,,,,
-CUST00461,Dayamai Singh,Male,2007-07-15,Mumbai,West,Standard,2023-07-17,DUPLICATE_CUSTOMER_ID,,,,,,
-CUST00589,Advik Manne,Male,1958-09-04,Hyderabad,South,Standard,2021-11-09,DUPLICATE_CUSTOMER_ID,,,,,,
-CUST01043,Advay Bora,Male,1991-04-02,Pune,West,Corporate,2021-09-07,DUPLICATE_CUSTOMER_ID,,,,,,
-CUST01822,Garima Sama,Female,1967-03-19,Kolkata,East,Premium,2018-04-05,DUPLICATE_CUSTOMER_ID,,,,,,
-CUST01985,Hemani Sethi,Male,2000-09-28,Bhopal,Central,Standard,2022-11-23,DUPLICATE_CUSTOMER_ID,,,,,,
-CUST00001,Aryan Maharaj,Male,1974-09-04,Kochi,,Standard,2019-07-26,INVALID_REGION,1,1,1,0,1,0
-CUST00081,Vansha Thakkar,Female,2005-09-06,Bhopal,,Premium,2020-08-27,INVALID_REGION,1,1,1,0,1,0
-CUST00113,Nitara Bakshi,Unknown,1992-08-02,Bengaluru,South,Standard,2020-10-09,INVALID_GENDER,1,1,0,1,1,0
-CUST00207,Frederick Khurana,Male,1992-06-07,Delhi,,Premium,2022-04-11,INVALID_REGION,1,1,1,0,1,0
-CUST00249,,Male,1983-04-15,Jaipur,North,Premium,,MISSING_CUSTOMER_NAME,1,0,1,1,0,0
-CUST00263,,Female,1992-09-22,Gurgaon,North,Standard,2022-01-22,MISSING_CUSTOMER_NAME,1,0,1,1,1,0
-CUST00386,Ayush Gole,Male,1965-06-28,Lucknow,Central,Premium,,INVALID_REGISTRATION_DATE,1,1,1,1,0,0
-CUST00451,Pranit Kala,Male,1997-08-23,Chandigarh,,Standard,2020-08-11,INVALID_REGION,1,1,1,0,1,0
-CUST00522,Sachi Bose,Female,2002-05-25,Mumbai,West,Standard,,INVALID_REGISTRATION_DATE,1,1,1,1,0,0
-CUST00548,,Female,1979-10-06,Kochi,South,Standard,2019-07-28,MISSING_CUSTOMER_NAME,1,0,1,1,1,0
-CUST00573,Yashasvi Shankar,Unknown,1982-09-30,Lucknow,Central,Standard,2024-04-28,INVALID_GENDER,1,1,0,1,1,0
-CUST00614,,Male,1994-06-09,Bhubaneswar,East,Standard,2019-04-09,MISSING_CUSTOMER_NAME,1,0,1,1,1,0
-CUST00651,Kashvi Sagar,Male,1959-01-06,Lucknow,,Standard,2019-05-20,INVALID_REGION,1,1,1,0,1,0
-CUST00760,Edhitha Patel,Male,1954-06-15,Mumbai,,Standard,2024-03-01,INVALID_REGION,1,1,1,0,1,0
-CUST00786,Avni Ramaswamy,Male,1992-08-19,Kolkata,,Corporate,2022-03-06,INVALID_REGION,1,1,1,0,1,0
-CUST00835,Shravya Bera,Male,1997-08-22,Bhopal,Central,Standard,,INVALID_REGISTRATION_DATE,1,1,1,1,0,0
-CUST00996,Urmi Wagle,Unknown,1965-04-21,Bengaluru,South,Standard,2022-08-10,INVALID_GENDER,1,1,0,1,1,0
-CUST01049,Finn Solanki,Female,1983-04-21,Delhi,,Standard,2023-07-10,INVALID_REGION,1,1,1,0,1,0
-CUST01186,Qadim Comar,Female,1999-03-28,Chennai,South,Standard,,INVALID_REGISTRATION_DATE,1,1,1,1,0,0
-CUST01214,,Female,1983-07-20,Bengaluru,South,Standard,2022-05-07,MISSING_CUSTOMER_NAME,1,0,1,1,1,0
-CUST01287,Anay Ramachandran,Female,1978-01-13,Chennai,,Standard,2021-07-02,INVALID_REGION,1,1,1,0,1,0
-CUST01345,Siddharth Doctor,Unknown,1957-05-27,Delhi,North,Standard,2018-11-11,INVALID_GENDER,1,1,0,1,1,0
-CUST01396,,Male,1962-09-14,Bhopal,Central,Standard,2018-03-20,MISSING_CUSTOMER_NAME,1,0,1,1,1,0
-CUST01472,,Female,1963-10-09,Lucknow,Central,Standard,2019-04-24,MISSING_CUSTOMER_NAME,1,0,1,1,1,0
-CUST01611,,Female,1971-03-17,Gurgaon,North,Premium,2022-05-11,MISSING_CUSTOMER_NAME,1,0,1,1,1,0
-CUST01641,,Female,2003-09-02,Hyderabad,South,Premium,2018-07-06,MISSING_CUSTOMER_NAME,1,0,1,1,1,0
-CUST01658,Anamika Sachar,Unknown,1958-06-18,Chandigarh,North,Premium,2018-04-17,INVALID_GENDER,1,1,0,1,1,0
-CUST01728,Sathvik Narula,Female,1982-05-10,Kolkata,,Standard,2020-10-02,INVALID_REGION,1,1,1,0,1,0
-CUST01810,,Female,1981-09-01,Bengaluru,South,Corporate,2022-03-22,MISSING_CUSTOMER_NAME,1,0,1,1,1,0
+customer_id,customer_name,gender,date_of_birth,city,region,customer_segment,registration_date,customer_id_valid,customer_name_valid,gender_valid,region_valid,registration_date_valid,customer_record_valid,issue_type
+CUST00231,Harita Randhawa,Female,1959-02-21,Hyderabad,South,Premium,2018-06-21,1,1,1,1,1,1,DUPLICATE_CUSTOMER_ID
+CUST00254,Yashawini Raghavan,Male,1994-02-09,Jaipur,North,Premium,2022-06-12,1,1,1,1,1,1,DUPLICATE_CUSTOMER_ID
+CUST00280,Dipta Goel,Male,1984-05-13,Bhopal,Central,Premium,2024-06-01,1,1,1,1,1,1,DUPLICATE_CUSTOMER_ID
+CUST00350,Tarak Kaul,Male,1963-06-01,Delhi,North,Standard,2024-10-29,1,1,1,1,1,1,DUPLICATE_CUSTOMER_ID
+CUST00373,Hemani Rastogi,Other,1971-10-12,Bhopal,Central,Standard,2019-11-26,1,1,1,1,1,1,DUPLICATE_CUSTOMER_ID
+CUST00461,Dayamai Singh,Male,2007-07-15,Mumbai,West,Standard,2023-07-17,1,1,1,1,1,1,DUPLICATE_CUSTOMER_ID
+CUST00589,Advik Manne,Male,1958-09-04,Hyderabad,South,Standard,2021-11-09,1,1,1,1,1,1,DUPLICATE_CUSTOMER_ID
+CUST01043,Advay Bora,Male,1991-04-02,Pune,West,Corporate,2021-09-07,1,1,1,1,1,1,DUPLICATE_CUSTOMER_ID
+CUST01822,Garima Sama,Female,1967-03-19,Kolkata,East,Premium,2018-04-05,1,1,1,1,1,1,DUPLICATE_CUSTOMER_ID
+CUST01985,Hemani Sethi,Male,2000-09-28,Bhopal,Central,Standard,2022-11-23,1,1,1,1,1,1,DUPLICATE_CUSTOMER_ID
+CUST00001,Aryan Maharaj,Male,1974-09-04,Kochi,,Standard,2019-07-26,1,1,1,0,1,0,INVALID_REGION
+CUST00081,Vansha Thakkar,Female,2005-09-06,Bhopal,,Premium,2020-08-27,1,1,1,0,1,0,INVALID_REGION
+CUST00113,Nitara Bakshi,Unknown,1992-08-02,Bengaluru,South,Standard,2020-10-09,1,1,0,1,1,0,INVALID_GENDER
+CUST00207,Frederick Khurana,Male,1992-06-07,Delhi,,Premium,2022-04-11,1,1,1,0,1,0,INVALID_REGION
+CUST00249,,Male,1983-04-15,Jaipur,North,Premium,,1,0,1,1,0,0,MISSING_CUSTOMER_NAME
+CUST00263,,Female,1992-09-22,Gurgaon,North,Standard,2022-01-22,1,0,1,1,1,0,MISSING_CUSTOMER_NAME
+CUST00386,Ayush Gole,Male,1965-06-28,Lucknow,Central,Premium,,1,1,1,1,0,0,INVALID_REGISTRATION_DATE
+CUST00451,Pranit Kala,Male,1997-08-23,Chandigarh,,Standard,2020-08-11,1,1,1,0,1,0,INVALID_REGION
+CUST00522,Sachi Bose,Female,2002-05-25,Mumbai,West,Standard,,1,1,1,1,0,0,INVALID_REGISTRATION_DATE
+CUST00548,,Female,1979-10-06,Kochi,South,Standard,2019-07-28,1,0,1,1,1,0,MISSING_CUSTOMER_NAME
+CUST00573,Yashasvi Shankar,Unknown,1982-09-30,Lucknow,Central,Standard,2024-04-28,1,1,0,1,1,0,INVALID_GENDER
+CUST00614,,Male,1994-06-09,Bhubaneswar,East,Standard,2019-04-09,1,0,1,1,1,0,MISSING_CUSTOMER_NAME
+CUST00651,Kashvi Sagar,Male,1959-01-06,Lucknow,,Standard,2019-05-20,1,1,1,0,1,0,INVALID_REGION
+CUST00760,Edhitha Patel,Male,1954-06-15,Mumbai,,Standard,2024-03-01,1,1,1,0,1,0,INVALID_REGION
+CUST00786,Avni Ramaswamy,Male,1992-08-19,Kolkata,,Corporate,2022-03-06,1,1,1,0,1,0,INVALID_REGION
+CUST00835,Shravya Bera,Male,1997-08-22,Bhopal,Central,Standard,,1,1,1,1,0,0,INVALID_REGISTRATION_DATE
+CUST00996,Urmi Wagle,Unknown,1965-04-21,Bengaluru,South,Standard,2022-08-10,1,1,0,1,1,0,INVALID_GENDER
+CUST01049,Finn Solanki,Female,1983-04-21,Delhi,,Standard,2023-07-10,1,1,1,0,1,0,INVALID_REGION
+CUST01186,Qadim Comar,Female,1999-03-28,Chennai,South,Standard,,1,1,1,1,0,0,INVALID_REGISTRATION_DATE
+CUST01214,,Female,1983-07-20,Bengaluru,South,Standard,2022-05-07,1,0,1,1,1,0,MISSING_CUSTOMER_NAME
+CUST01287,Anay Ramachandran,Female,1978-01-13,Chennai,,Standard,2021-07-02,1,1,1,0,1,0,INVALID_REGION
+CUST01345,Siddharth Doctor,Unknown,1957-05-27,Delhi,North,Standard,2018-11-11,1,1,0,1,1,0,INVALID_GENDER
+CUST01396,,Male,1962-09-14,Bhopal,Central,Standard,2018-03-20,1,0,1,1,1,0,MISSING_CUSTOMER_NAME
+CUST01472,,Female,1963-10-09,Lucknow,Central,Standard,2019-04-24,1,0,1,1,1,0,MISSING_CUSTOMER_NAME
+CUST01611,,Female,1971-03-17,Gurgaon,North,Premium,2022-05-11,1,0,1,1,1,0,MISSING_CUSTOMER_NAME
+CUST01641,,Female,2003-09-02,Hyderabad,South,Premium,2018-07-06,1,0,1,1,1,0,MISSING_CUSTOMER_NAME
+CUST01658,Anamika Sachar,Unknown,1958-06-18,Chandigarh,North,Premium,2018-04-17,1,1,0,1,1,0,INVALID_GENDER
+CUST01728,Sathvik Narula,Female,1982-05-10,Kolkata,,Standard,2020-10-02,1,1,1,0,1,0,INVALID_REGION
+CUST01810,,Female,1981-09-01,Bengaluru,South,Corporate,2022-03-22,1,0,1,1,1,0,MISSING_CUSTOMER_NAME

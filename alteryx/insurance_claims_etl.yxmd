@@ -120,7 +120,7 @@
     </Node>
     <Node ToolID="4">
       <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
-        <Position x="534" y="66" />
+        <Position x="522" y="162" />
       </GuiSettings>
       <Properties>
         <Configuration>
@@ -143,7 +143,7 @@
     </Node>
     <Node ToolID="5">
       <GuiSettings Plugin="AlteryxBasePluginsGui.Unique.Unique">
-        <Position x="690" y="258" />
+        <Position x="618" y="90" />
       </GuiSettings>
       <Properties>
         <Configuration>
@@ -153,7 +153,7 @@
         </Configuration>
         <Annotation DisplayMode="0">
           <Name>05A - Validate - Duplicate Customer IDs</Name>
-          <DefaultAnnotationText>05A - Validate - Duplicate Customer IDs</DefaultAnnotationText>
+          <DefaultAnnotationText />
           <Left value="False" />
         </Annotation>
       </Properties>
@@ -161,7 +161,7 @@
     </Node>
     <Node ToolID="6">
       <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
-        <Position x="690" y="66" />
+        <Position x="738" y="66" />
       </GuiSettings>
       <Properties>
         <Configuration>
@@ -373,6 +373,405 @@ before reporting and KPI calculation.</Text>
         </Annotation>
       </Properties>
     </Node>
+    <Node ToolID="18">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="54" y="702" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File OutputFileName="" RecordLimit="" SearchSubDirs="False" FileFormat="0">C:\Users\ARUN\Desktop\insurance-claims-data-processing-reporting\data\raw\policies.csv</File>
+          <FormatSpecificOptions>
+            <CodePage>28591</CodePage>
+            <Delimeter>,</Delimeter>
+            <IgnoreErrors>False</IgnoreErrors>
+            <FieldLen>254</FieldLen>
+            <AllowShareWrite>False</AllowShareWrite>
+            <HeaderRow>True</HeaderRow>
+            <IgnoreQuotes>DoubleQuotes</IgnoreQuotes>
+            <ImportLine>1</ImportLine>
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name>01 - Input - Raw Policies</Name>
+          <DefaultAnnotationText>01 - Input - Raw Policies</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="policy_id" size="254" source="File: C:\Users\ARUN\Desktop\insurance-claims-data-processing-reporting\data\raw\policies.csv" type="V_String" />
+            <Field name="customer_id" size="254" source="File: C:\Users\ARUN\Desktop\insurance-claims-data-processing-reporting\data\raw\policies.csv" type="V_String" />
+            <Field name="policy_type" size="254" source="File: C:\Users\ARUN\Desktop\insurance-claims-data-processing-reporting\data\raw\policies.csv" type="V_String" />
+            <Field name="policy_start_date" size="254" source="File: C:\Users\ARUN\Desktop\insurance-claims-data-processing-reporting\data\raw\policies.csv" type="V_String" />
+            <Field name="policy_end_date" size="254" source="File: C:\Users\ARUN\Desktop\insurance-claims-data-processing-reporting\data\raw\policies.csv" type="V_String" />
+            <Field name="premium_amount" size="254" source="File: C:\Users\ARUN\Desktop\insurance-claims-data-processing-reporting\data\raw\policies.csv" type="V_String" />
+            <Field name="policy_status" size="254" source="File: C:\Users\ARUN\Desktop\insurance-claims-data-processing-reporting\data\raw\policies.csv" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="19">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="210" y="702" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="policy_id" selected="True" type="String" size="8192" />
+            <SelectField field="customer_id" selected="True" type="String" size="8192" />
+            <SelectField field="policy_type" selected="True" type="String" size="8192" />
+            <SelectField field="policy_start_date" selected="True" type="Date" size="10" />
+            <SelectField field="policy_end_date" selected="True" type="Date" size="10" />
+            <SelectField field="premium_amount" selected="True" type="Double" size="8" />
+            <SelectField field="policy_status" selected="True" type="String" size="8192" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name>02 - Schema - Policy Fields</Name>
+          <DefaultAnnotationText>02 - Schema - Policy Fields</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="20">
+      <GuiSettings>
+        <Position x="366" y="702" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Value name="Check Box (135)">False</Value>
+          <Value name="Check Box (136)">False</Value>
+          <Value name="List Box (11)">"policy_id","customer_id","policy_type","policy_status"</Value>
+          <Value name="Check Box (84)">False</Value>
+          <Value name="Check Box (117)">False</Value>
+          <Value name="Check Box (15)">True</Value>
+          <Value name="Check Box (109)">False</Value>
+          <Value name="Check Box (122)">False</Value>
+          <Value name="Check Box (53)">False</Value>
+          <Value name="Check Box (58)">False</Value>
+          <Value name="Check Box (70)">False</Value>
+          <Value name="Check Box (77)">False</Value>
+          <Value name="Drop Down (81)">upper</Value>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name>03 - Clean - Policy Fields</Name>
+          <DefaultAnnotationText>03 - Clean - Policy Fields</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+      </Properties>
+      <EngineSettings Macro="Cleanse.yxmc" />
+    </Node>
+    <Node ToolID="21">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Unique.Unique">
+        <Position x="522" y="702" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <UniqueFields>
+            <Field field="policy_id" />
+          </UniqueFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name>04 - Check - Duplicate Policy IDs</Name>
+          <DefaultAnnotationText>04 - Check - Duplicate Policy IDs</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnique" />
+    </Node>
+    <Node ToolID="22">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="702" y="690" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="IF IsNull([policy_id]) OR Trim([policy_id]) = &quot;&quot; THEN 0 ELSE 1 ENDIF" field="policy_id_valid" size="2" type="Int16" enabled="true" />
+            <FormulaField expression="IF IsNull([policy_start_date])&#xA;OR IsNull([policy_end_date])&#xA;OR [policy_end_date] &lt;= [policy_start_date]&#xA;THEN 0&#xA;ELSE 1&#xA;ENDIF" field="policy_dates_valid" size="2" type="Int16" enabled="true" />
+            <FormulaField expression="IF IsNull([premium_amount]) OR [premium_amount] &lt;= 0 THEN 0 ELSE 1 ENDIF" field="premium_valid" size="2" type="Int16" enabled="true" />
+            <FormulaField expression="IF [policy_status] IN (&quot;Active&quot;,&quot;Expired&quot;,&quot;Cancelled&quot;)&#xA;THEN 1&#xA;ELSE 0&#xA;ENDIF" field="policy_status_valid" size="2" type="Int16" enabled="true" />
+            <FormulaField expression="IF [policy_id_valid] = 1&#xA;AND [policy_dates_valid] = 1&#xA;AND [premium_valid] = 1&#xA;AND [policy_status_valid] = 1&#xA;THEN 1&#xA;ELSE 0&#xA;ENDIF" field="policy_record_valid" size="2" type="Int16" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name>05 - Validate - Policy Rules</Name>
+          <AnnotationText><![CDATA[
+]]></AnnotationText>
+          <DefaultAnnotationText>policy_id_valid = IF IsNull([policy_id]) OR Trim([policy_id]) = "" THEN 0 ELSE 1...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="23">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="858" y="690" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Expression>[policy_record_valid] = 1</Expression>
+          <Mode>Custom</Mode>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name>06 - Filter - Valid Policies</Name>
+          <DefaultAnnotationText>[policy_record_valid] = 1</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="24">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="1014" y="702" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="IF [policy_id_valid] = 0 THEN &quot;MISSING_POLICY_ID&quot;&#xA;ELSEIF [policy_dates_valid] = 0 THEN &quot;INVALID_POLICY_DATES&quot;&#xA;ELSEIF [premium_valid] = 0 THEN &quot;INVALID_PREMIUM&quot;&#xA;ELSEIF [policy_status_valid] = 0 THEN &quot;INVALID_POLICY_STATUS&quot;&#xA;ELSE &quot;POLICY_VALIDATION_ERROR&quot;&#xA;ENDIF" field="issue_type" size="50" type="V_String" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name>07 - QC - Policy Rule Issues</Name>
+          <AnnotationText><![CDATA[
+]]></AnnotationText>
+          <DefaultAnnotationText>issue_type = IF [policy_id_valid] = 0 THEN "MISSING_POLICY_ID"
+ELSEIF [policy_da...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="25">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="702" y="762" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="&quot;DUPLICATE_POLICY_ID&quot;" field="issue_type" size="1073741823" type="V_WString" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[issue_type = "DUPLICATE_POLICY_ID"
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="26">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Union.Union">
+        <Position x="966" y="834" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <ByName_ErrorMode>Warning</ByName_ErrorMode>
+          <ByName_OutputMode>All</ByName_OutputMode>
+          <Mode>ByName</Mode>
+          <SetOutputOrder value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnion" />
+    </Node>
+    <Node ToolID="27">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileOutput.DbFileOutput">
+        <Position x="1218" y="834" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <File MaxRecords="" FileFormat="0">C:\Users\ARUN\Desktop\insurance-claims-data-processing-reporting\data\quality_control\policies_qc_exceptions.csv</File>
+          <Passwords />
+          <Disable>False</Disable>
+          <FormatSpecificOptions>
+            <LineEndStyle>CRLF</LineEndStyle>
+            <Delimeter>,</Delimeter>
+            <ForceQuotes>False</ForceQuotes>
+            <HeaderRow>True</HeaderRow>
+            <CodePage>28591</CodePage>
+            <WriteBOM>True</WriteBOM>
+            <SuppressBlankFile>False</SuppressBlankFile>
+          </FormatSpecificOptions>
+          <MultiFile value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name>08 - Output - Policy QC Exceptions</Name>
+          <DefaultAnnotationText>08 - Output - Policy QC Exceptions</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileOutput" />
+    </Node>
+    <Node ToolID="28">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileOutput.DbFileOutput">
+        <Position x="1218" y="678" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <File MaxRecords="" FileFormat="0">C:\Users\ARUN\Desktop\insurance-claims-data-processing-reporting\data\processed\policies_clean.csv</File>
+          <Passwords />
+          <Disable>False</Disable>
+          <FormatSpecificOptions>
+            <LineEndStyle>CRLF</LineEndStyle>
+            <Delimeter>,</Delimeter>
+            <ForceQuotes>False</ForceQuotes>
+            <HeaderRow>True</HeaderRow>
+            <CodePage>28591</CodePage>
+            <WriteBOM>True</WriteBOM>
+            <SuppressBlankFile>False</SuppressBlankFile>
+          </FormatSpecificOptions>
+          <MultiFile value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name>09 - Output - Clean Policies</Name>
+          <DefaultAnnotationText>09 - Output - Clean Policies</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileOutput" />
+    </Node>
+    <Node ToolID="29">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="54" y="930" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File OutputFileName="" RecordLimit="" SearchSubDirs="False" FileFormat="0">C:\Users\ARUN\Desktop\insurance-claims-data-processing-reporting\data\processed\customers_clean.csv</File>
+          <FormatSpecificOptions>
+            <CodePage>28591</CodePage>
+            <Delimeter>,</Delimeter>
+            <IgnoreErrors>False</IgnoreErrors>
+            <FieldLen>254</FieldLen>
+            <AllowShareWrite>False</AllowShareWrite>
+            <HeaderRow>True</HeaderRow>
+            <IgnoreQuotes>DoubleQuotes</IgnoreQuotes>
+            <ImportLine>1</ImportLine>
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name>10 - Input - Clean Customers</Name>
+          <DefaultAnnotationText>10 - Input - Clean Customers</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="customer_id" size="254" source="File: C:\Users\ARUN\Desktop\insurance-claims-data-processing-reporting\data\processed\customers_clean.csv" type="V_String" />
+            <Field name="customer_name" size="254" source="File: C:\Users\ARUN\Desktop\insurance-claims-data-processing-reporting\data\processed\customers_clean.csv" type="V_String" />
+            <Field name="gender" size="254" source="File: C:\Users\ARUN\Desktop\insurance-claims-data-processing-reporting\data\processed\customers_clean.csv" type="V_String" />
+            <Field name="date_of_birth" size="254" source="File: C:\Users\ARUN\Desktop\insurance-claims-data-processing-reporting\data\processed\customers_clean.csv" type="V_String" />
+            <Field name="city" size="254" source="File: C:\Users\ARUN\Desktop\insurance-claims-data-processing-reporting\data\processed\customers_clean.csv" type="V_String" />
+            <Field name="region" size="254" source="File: C:\Users\ARUN\Desktop\insurance-claims-data-processing-reporting\data\processed\customers_clean.csv" type="V_String" />
+            <Field name="customer_segment" size="254" source="File: C:\Users\ARUN\Desktop\insurance-claims-data-processing-reporting\data\processed\customers_clean.csv" type="V_String" />
+            <Field name="registration_date" size="254" source="File: C:\Users\ARUN\Desktop\insurance-claims-data-processing-reporting\data\processed\customers_clean.csv" type="V_String" />
+            <Field name="customer_id_valid" size="254" source="File: C:\Users\ARUN\Desktop\insurance-claims-data-processing-reporting\data\processed\customers_clean.csv" type="V_String" />
+            <Field name="customer_name_valid" size="254" source="File: C:\Users\ARUN\Desktop\insurance-claims-data-processing-reporting\data\processed\customers_clean.csv" type="V_String" />
+            <Field name="gender_valid" size="254" source="File: C:\Users\ARUN\Desktop\insurance-claims-data-processing-reporting\data\processed\customers_clean.csv" type="V_String" />
+            <Field name="region_valid" size="254" source="File: C:\Users\ARUN\Desktop\insurance-claims-data-processing-reporting\data\processed\customers_clean.csv" type="V_String" />
+            <Field name="registration_date_valid" size="254" source="File: C:\Users\ARUN\Desktop\insurance-claims-data-processing-reporting\data\processed\customers_clean.csv" type="V_String" />
+            <Field name="customer_record_valid" size="254" source="File: C:\Users\ARUN\Desktop\insurance-claims-data-processing-reporting\data\processed\customers_clean.csv" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="30">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="210" y="930" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="customer_id" selected="True" />
+            <SelectField field="*Unknown" selected="False" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name>11 - Select - Customer Key</Name>
+          <DefaultAnnotationText>11 - Select - Customer Key</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="31">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="438" y="954" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="False">
+          <JoinInfo connection="Left">
+            <Field field="customer_id" />
+          </JoinInfo>
+          <JoinInfo connection="Right">
+            <Field field="customer_id" />
+          </JoinInfo>
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Right_customer_id" selected="True" rename="Right_customer_id" input="Right_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="32">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="702" y="906" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="&quot;INVALID_CUSTOMER_REFERENCE&quot;" field="issue_type" size="2147483647" type="V_String" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name>12 - QC - Invalid Customer Reference</Name>
+          <AnnotationText><![CDATA[issue_type = "INVALID_CUSTOMER_REFERENCE"
+]]></AnnotationText>
+          <DefaultAnnotationText>12 - QC - Invalid Customer Reference</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
   </Nodes>
   <Connections>
     <Connection>
@@ -388,16 +787,16 @@ before reporting and KPI calculation.</Text>
       <Destination ToolID="4" Connection="Input" />
     </Connection>
     <Connection>
-      <Origin ToolID="3" Connection="Output" />
-      <Destination ToolID="5" Connection="Input" />
-    </Connection>
-    <Connection>
       <Origin ToolID="4" Connection="Output" />
-      <Destination ToolID="6" Connection="Input" />
+      <Destination ToolID="5" Connection="Input" />
     </Connection>
     <Connection>
       <Origin ToolID="5" Connection="Duplicates" />
       <Destination ToolID="10" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="5" Connection="Unique" />
+      <Destination ToolID="6" Connection="Input" />
     </Connection>
     <Connection>
       <Origin ToolID="6" Connection="False" />
@@ -418,6 +817,70 @@ before reporting and KPI calculation.</Text>
     <Connection>
       <Origin ToolID="13" Connection="Output" />
       <Destination ToolID="9" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="18" Connection="Output" />
+      <Destination ToolID="19" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="19" Connection="Output" />
+      <Destination ToolID="20" Connection="Input2" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="20" Connection="Output26" />
+      <Destination ToolID="21" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="21" Connection="Unique" />
+      <Destination ToolID="22" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="21" Connection="Duplicates" />
+      <Destination ToolID="25" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="22" Connection="Output" />
+      <Destination ToolID="23" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="23" Connection="False" />
+      <Destination ToolID="24" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="23" Connection="True" />
+      <Destination ToolID="31" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="30" Connection="Output" />
+      <Destination ToolID="31" Connection="Right" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="24" Connection="Output" />
+      <Destination ToolID="26" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="25" Connection="Output" />
+      <Destination ToolID="26" Connection="Input" />
+    </Connection>
+    <Connection name="#3">
+      <Origin ToolID="32" Connection="Output" />
+      <Destination ToolID="26" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="26" Connection="Output" />
+      <Destination ToolID="27" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="29" Connection="Output" />
+      <Destination ToolID="30" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="31" Connection="Join" />
+      <Destination ToolID="28" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="31" Connection="Left" />
+      <Destination ToolID="32" Connection="Input" />
     </Connection>
   </Connections>
   <Properties>

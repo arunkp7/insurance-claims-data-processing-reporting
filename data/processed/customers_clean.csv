@@ -1,7 +1,6 @@
 customer_id,customer_name,gender,date_of_birth,city,region,customer_segment,registration_date,customer_id_valid,customer_name_valid,gender_valid,region_valid,registration_date_valid,customer_record_valid
 CUST00002,Udant Dewan,Male,1998-12-05,Kolkata,East,Standard,2022-09-25,1,1,1,1,1,1
 CUST00003,Gagan Sami,Male,1969-08-13,Delhi,North,Standard,2024-10-01,1,1,1,1,1,1
-CUST01985,Ayushman Chander,Female,1998-11-21,Delhi,North,Standard,2023-01-14,1,1,1,1,1,1
 CUST00005,Viraj Tiwari,Male,1950-08-01,Hyderabad,South,Premium,2019-10-16,1,1,1,1,1,1
 CUST00006,Rushil Saini,Male,1974-12-06,Kolkata,East,Standard,2021-10-10,1,1,1,1,1,1
 CUST00007,Saumya Mall,Male,1958-09-05,Gurgaon,North,Standard,2021-11-09,1,1,1,1,1,1
@@ -197,7 +196,6 @@ CUST00198,Veda Shroff,Female,1987-04-11,Chennai,South,Premium,2023-04-19,1,1,1,1
 CUST00199,Amrita Naidu,Male,1962-12-23,Chandigarh,North,Standard,2024-09-21,1,1,1,1,1,1
 CUST00200,Gabriel Mallick,Female,1962-04-01,Chennai,South,Premium,2021-02-05,1,1,1,1,1,1
 CUST00201,Yagnesh Shetty,Female,1987-03-24,Bhubaneswar,East,Standard,2023-09-11,1,1,1,1,1,1
-CUST00350,Gayathri Balakrishnan,Female,1975-05-18,Mumbai,West,Premium,2024-08-01,1,1,1,1,1,1
 CUST00203,Ekta Gopal,Other,1993-12-05,Hyderabad,South,Premium,2023-01-04,1,1,1,1,1,1
 CUST00204,Simon Pant,Female,1979-10-29,Chennai,South,Standard,2024-02-04,1,1,1,1,1,1
 CUST00205,Harini Mammen,Male,1978-11-14,Ahmedabad,West,Premium,2025-10-27,1,1,1,1,1,1
@@ -218,7 +216,6 @@ CUST00220,Utkarsh Patel,Female,1966-02-26,Ahmedabad,West,Standard,2018-11-20,1,1
 CUST00221,Chasmum Atwal,Female,2005-08-06,Hyderabad,South,Premium,2023-08-01,1,1,1,1,1,1
 CUST00222,Anusha Bath,Female,1970-10-31,Bhopal,Central,Standard,2020-11-06,1,1,1,1,1,1
 CUST00223,Brinda Date,Male,1950-11-04,Bengaluru,South,Premium,2023-03-21,1,1,1,1,1,1
-CUST00461,Harshil Arora,Male,1999-01-14,Bhopal,Central,Standard,2022-12-15,1,1,1,1,1,1
 CUST00225,Upasna Srinivas,Other,1976-11-02,Pune,West,Standard,2022-10-04,1,1,1,1,1,1
 CUST00226,Harini Gour,Male,1977-02-07,Kolkata,East,Standard,2022-04-25,1,1,1,1,1,1
 CUST00227,Zayyan Sridhar,Female,1971-04-13,Lucknow,Central,Standard,2022-01-10,1,1,1,1,1,1
@@ -342,7 +339,7 @@ CUST00346,Jason Sha,Male,1957-04-28,Chandigarh,North,Standard,2018-04-26,1,1,1,1
 CUST00347,Simon Bail,Female,1980-01-30,Pune,West,Premium,2019-07-18,1,1,1,1,1,1
 CUST00348,Gauri Kohli,Male,1992-05-21,Delhi,North,Premium,2019-07-23,1,1,1,1,1,1
 CUST00349,Samesh Biswas,Female,1990-03-31,Bhubaneswar,East,Standard,2018-11-21,1,1,1,1,1,1
-CUST00350,Tarak Kaul,Male,1963-06-01,Delhi,North,Standard,2024-10-29,1,1,1,1,1,1
+CUST00350,Gayathri Balakrishnan,Female,1975-05-18,Mumbai,West,Premium,2024-08-01,1,1,1,1,1,1
 CUST00351,Manbir Agate,Male,1975-11-06,Chennai,South,Standard,2019-05-15,1,1,1,1,1,1
 CUST00352,Maanav De,Male,2007-04-29,Delhi,North,Premium,2023-02-16,1,1,1,1,1,1
 CUST00353,Owen Choudhary,Male,1994-11-04,Gurgaon,North,Standard,2018-03-09,1,1,1,1,1,1
@@ -451,7 +448,7 @@ CUST00457,Noah Sarma,Female,1987-06-29,Bhopal,Central,Premium,2019-12-22,1,1,1,1
 CUST00458,Nirja Patla,Female,1985-08-13,Bhopal,Central,Premium,2020-02-03,1,1,1,1,1,1
 CUST00459,Sachi Mane,Female,1975-12-21,Bhopal,Central,Premium,2018-02-07,1,1,1,1,1,1
 CUST00460,Vivaan Walla,Female,1959-08-18,Mumbai,West,Corporate,2021-10-04,1,1,1,1,1,1
-CUST00461,Dayamai Singh,Male,2007-07-15,Mumbai,West,Standard,2023-07-17,1,1,1,1,1,1
+CUST00461,Harshil Arora,Male,1999-01-14,Bhopal,Central,Standard,2022-12-15,1,1,1,1,1,1
 CUST00462,Jhalak Sastry,Female,1995-03-28,Bhopal,Central,Standard,2020-02-29,1,1,1,1,1,1
 CUST00463,Baghyawati Raja,Male,1964-07-30,Bhubaneswar,East,Premium,2025-04-09,1,1,1,1,1,1
 CUST00464,Neel Iyengar,Female,1951-04-07,Mumbai,West,Premium,2021-04-23,1,1,1,1,1,1
@@ -550,7 +547,6 @@ CUST00558,Elijah Bhasin,Male,1966-10-24,Gurgaon,North,Standard,2024-03-31,1,1,1,
 CUST00559,Ria Sagar,Female,1959-04-08,Chennai,South,Standard,2021-12-20,1,1,1,1,1,1
 CUST00560,Ucchal Jani,Male,2003-08-27,Chennai,South,Premium,2022-04-27,1,1,1,1,1,1
 CUST00561,Maanas Munshi,Male,1984-10-16,Delhi,North,Premium,2024-04-10,1,1,1,1,1,1
-CUST00373,Hemani Rastogi,Other,1971-10-12,Bhopal,Central,Standard,2019-11-26,1,1,1,1,1,1
 CUST00563,Kamala Varma,Male,1962-06-16,Kochi,South,Standard,2021-01-04,1,1,1,1,1,1
 CUST00564,Eiravati Khurana,Male,1965-01-01,Bengaluru,South,Standard,2022-09-21,1,1,1,1,1,1
 CUST00565,Jason Loke,Female,1956-11-25,Mumbai,West,Standard,2020-10-07,1,1,1,1,1,1
@@ -752,7 +748,6 @@ CUST00764,Rachit Sankar,Female,1977-08-31,Bengaluru,South,Premium,2023-04-13,1,1
 CUST00765,Yauvani Reddy,Female,1973-10-10,Bengaluru,South,Standard,2024-02-07,1,1,1,1,1,1
 CUST00766,Atharv Chakraborty,Male,1984-03-22,Ahmedabad,West,Standard,2022-12-31,1,1,1,1,1,1
 CUST00767,Girik Nair,Male,1991-09-22,Delhi,North,Standard,2021-01-05,1,1,1,1,1,1
-CUST00589,Advik Manne,Male,1958-09-04,Hyderabad,South,Standard,2021-11-09,1,1,1,1,1,1
 CUST00769,Lipika Chad,Female,2002-11-28,Bhubaneswar,East,Standard,2018-09-07,1,1,1,1,1,1
 CUST00770,Omkaar Rai,Male,1996-11-18,Lucknow,Central,Standard,2024-01-03,1,1,1,1,1,1
 CUST00771,Liam Luthra,Female,1992-08-07,Kochi,South,Standard,2020-08-23,1,1,1,1,1,1
@@ -767,7 +762,6 @@ CUST00779,Meghana Natarajan,Female,2002-09-18,Bhubaneswar,East,Standard,2022-09-
 CUST00780,Forum Sarraf,Male,1963-04-19,Gurgaon,North,Standard,2024-07-14,1,1,1,1,1,1
 CUST00781,Qushi Deshpande,Other,1958-12-28,Bhubaneswar,East,Corporate,2024-04-23,1,1,1,1,1,1
 CUST00782,Ekani Iyer,Male,1975-09-01,Bhubaneswar,East,Premium,2021-11-09,1,1,1,1,1,1
-CUST00280,Dipta Goel,Male,1984-05-13,Bhopal,Central,Premium,2024-06-01,1,1,1,1,1,1
 CUST00784,Eiravati Manne,Male,1965-06-13,Hyderabad,South,Standard,2019-08-13,1,1,1,1,1,1
 CUST00785,Xavier Nanda,Female,1986-01-15,Hyderabad,South,Standard,2021-09-19,1,1,1,1,1,1
 CUST00787,Ishaan Iyengar,Male,1977-03-10,Delhi,North,Standard,2023-07-07,1,1,1,1,1,1
@@ -1517,7 +1511,6 @@ CUST01539,Upadhriti Maharaj,Male,1979-06-09,Kolkata,East,Standard,2022-04-26,1,1
 CUST01540,Ekapad Wali,Male,1977-12-28,Mumbai,West,Premium,2022-12-24,1,1,1,1,1,1
 CUST01541,Shivani Merchant,Female,1976-01-27,Chandigarh,North,Corporate,2022-10-19,1,1,1,1,1,1
 CUST01542,Jeevika Setty,Female,1992-09-03,Chandigarh,North,Corporate,2022-02-14,1,1,1,1,1,1
-CUST00254,Yashawini Raghavan,Male,1994-02-09,Jaipur,North,Premium,2022-06-12,1,1,1,1,1,1
 CUST01544,Anirudh Patla,Female,1957-08-17,Bengaluru,South,Standard,2022-06-06,1,1,1,1,1,1
 CUST01545,Ekani Bhatnagar,Female,1959-02-16,Ahmedabad,West,Premium,2019-11-23,1,1,1,1,1,1
 CUST01546,Ranveer Viswanathan,Male,1967-11-11,Gurgaon,North,Standard,2024-09-02,1,1,1,1,1,1
@@ -1630,7 +1623,6 @@ CUST01654,Kashvi Gour,Female,1963-04-14,Gurgaon,North,Standard,2019-01-19,1,1,1,
 CUST01655,Vyanjana Som,Female,1966-03-17,Chandigarh,North,Premium,2023-09-15,1,1,1,1,1,1
 CUST01656,Nihal Hans,Male,2002-07-18,Lucknow,Central,Standard,2018-01-17,1,1,1,1,1,1
 CUST01657,Bachittar Rege,Female,1966-03-14,Chennai,South,Standard,2018-11-11,1,1,1,1,1,1
-CUST01822,Samaksh Jayaraman,Female,1960-12-11,Mumbai,West,Standard,2024-08-15,1,1,1,1,1,1
 CUST01660,Peter Sarna,Female,1979-01-10,Bhopal,Central,Standard,2018-11-29,1,1,1,1,1,1
 CUST01661,Ekta Shankar,Female,1993-01-18,Bengaluru,South,Standard,2021-01-08,1,1,1,1,1,1
 CUST01662,Prisha Ravel,Female,1979-07-22,Hyderabad,South,Corporate,2025-05-11,1,1,1,1,1,1
@@ -1692,7 +1684,6 @@ CUST01717,Simon Apte,Female,1980-07-13,Chandigarh,North,Premium,2018-07-11,1,1,1
 CUST01718,Baghyawati Kumar,Female,1973-12-31,Bhubaneswar,East,Premium,2025-09-27,1,1,1,1,1,1
 CUST01719,Darika Mital,Female,1959-05-06,Lucknow,Central,Premium,2022-11-29,1,1,1,1,1,1
 CUST01720,Abeer Comar,Male,1959-12-14,Bhubaneswar,East,Corporate,2024-11-05,1,1,1,1,1,1
-CUST00231,Harita Randhawa,Female,1959-02-21,Hyderabad,South,Premium,2018-06-21,1,1,1,1,1,1
 CUST01722,Parth Hari,Male,2006-07-07,Chennai,South,Standard,2020-04-21,1,1,1,1,1,1
 CUST01723,Hamsini Srinivas,Male,1976-03-17,Bhopal,Central,Premium,2023-09-04,1,1,1,1,1,1
 CUST01724,Balendra Deshpande,Female,1958-11-28,Bengaluru,South,Standard,2022-01-29,1,1,1,1,1,1
@@ -1775,7 +1766,6 @@ CUST01801,Siddharth Ghose,Male,1958-01-18,Hyderabad,South,Standard,2019-05-19,1,
 CUST01802,Liam Guha,Male,1999-12-04,Lucknow,Central,Corporate,2022-11-05,1,1,1,1,1,1
 CUST01803,Jagvi Sahni,Female,1978-07-23,Chandigarh,North,Premium,2021-11-04,1,1,1,1,1,1
 CUST01804,Bhavya Dass,Male,1990-08-13,Kochi,South,Standard,2025-06-05,1,1,1,1,1,1
-CUST01043,Advay Bora,Male,1991-04-02,Pune,West,Corporate,2021-09-07,1,1,1,1,1,1
 CUST01806,Maanas Sur,Female,1961-12-30,Delhi,North,Standard,2018-01-09,1,1,1,1,1,1
 CUST01807,Laban Chad,Male,1950-11-10,Hyderabad,South,Premium,2022-08-20,1,1,1,1,1,1
 CUST01808,Ojasvi Shah,Female,1993-11-13,Chennai,South,Premium,2024-01-14,1,1,1,1,1,1
@@ -1791,7 +1781,7 @@ CUST01818,Gaurang Korpal,Male,1974-11-19,Ahmedabad,West,Standard,2023-07-17,1,1,
 CUST01819,Faras Zacharia,Female,2000-10-02,Jaipur,North,Premium,2024-10-05,1,1,1,1,1,1
 CUST01820,Chatresh Oza,Male,2002-10-07,Hyderabad,South,Standard,2018-09-24,1,1,1,1,1,1
 CUST01821,Upasna Setty,Male,2001-02-16,Jaipur,North,Premium,2023-11-13,1,1,1,1,1,1
-CUST01822,Garima Sama,Female,1967-03-19,Kolkata,East,Premium,2018-04-05,1,1,1,1,1,1
+CUST01822,Samaksh Jayaraman,Female,1960-12-11,Mumbai,West,Standard,2024-08-15,1,1,1,1,1,1
 CUST01823,Chaitaly Mann,Female,2005-02-15,Kolkata,East,Standard,2024-04-13,1,1,1,1,1,1
 CUST01824,Balendra Modi,Male,1988-04-26,Bhopal,Central,Standard,2025-04-16,1,1,1,1,1,1
 CUST01825,Darsh Solanki,Female,1978-12-24,Delhi,North,Standard,2022-07-25,1,1,1,1,1,1
@@ -1954,7 +1944,7 @@ CUST01981,Vanya Kadakia,Male,1967-01-05,Chandigarh,North,Standard,2023-08-13,1,1
 CUST01982,Ekani Pandit,Female,1994-02-02,Kolkata,East,Standard,2022-08-31,1,1,1,1,1,1
 CUST01983,Yahvi Sampath,Other,1983-06-24,Ahmedabad,West,Standard,2021-06-14,1,1,1,1,1,1
 CUST01984,Chatura Bhatnagar,Other,1956-05-23,Kochi,South,Standard,2018-06-09,1,1,1,1,1,1
-CUST01985,Hemani Sethi,Male,2000-09-28,Bhopal,Central,Standard,2022-11-23,1,1,1,1,1,1
+CUST01985,Ayushman Chander,Female,1998-11-21,Delhi,North,Standard,2023-01-14,1,1,1,1,1,1
 CUST01986,Yachana Vyas,Female,1981-04-10,Mumbai,West,Standard,2023-06-25,1,1,1,1,1,1
 CUST01987,Upma Wali,Female,1955-03-06,Kochi,South,Premium,2022-10-03,1,1,1,1,1,1
 CUST01988,Siya Pillai,Male,1992-11-10,Kolkata,East,Standard,2022-01-20,1,1,1,1,1,1
