@@ -1,0 +1,484 @@
+<?xml version="1.0"?>
+<AlteryxDocument yxmdVer="2025.2" RunE2="T">
+  <Nodes>
+    <Node ToolID="1">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="54" y="162" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File OutputFileName="" RecordLimit="" SearchSubDirs="False" FileFormat="0">C:\Users\ARUN\Desktop\insurance-claims-data-processing-reporting\data\raw\customers.csv</File>
+          <FormatSpecificOptions>
+            <CodePage>28591</CodePage>
+            <Delimeter>,</Delimeter>
+            <IgnoreErrors>False</IgnoreErrors>
+            <FieldLen>254</FieldLen>
+            <AllowShareWrite>False</AllowShareWrite>
+            <HeaderRow>True</HeaderRow>
+            <IgnoreQuotes>DoubleQuotes</IgnoreQuotes>
+            <ImportLine>1</ImportLine>
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name>01 - Input - Raw Customers</Name>
+          <DefaultAnnotationText>01 - Input - Raw Customers</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="customer_id" size="254" source="File: C:\Users\ARUN\Desktop\insurance-claims-data-processing-reporting\data\raw\customers.csv" type="V_String" />
+            <Field name="customer_name" size="254" source="File: C:\Users\ARUN\Desktop\insurance-claims-data-processing-reporting\data\raw\customers.csv" type="V_String" />
+            <Field name="gender" size="254" source="File: C:\Users\ARUN\Desktop\insurance-claims-data-processing-reporting\data\raw\customers.csv" type="V_String" />
+            <Field name="date_of_birth" size="254" source="File: C:\Users\ARUN\Desktop\insurance-claims-data-processing-reporting\data\raw\customers.csv" type="V_String" />
+            <Field name="city" size="254" source="File: C:\Users\ARUN\Desktop\insurance-claims-data-processing-reporting\data\raw\customers.csv" type="V_String" />
+            <Field name="region" size="254" source="File: C:\Users\ARUN\Desktop\insurance-claims-data-processing-reporting\data\raw\customers.csv" type="V_String" />
+            <Field name="customer_segment" size="254" source="File: C:\Users\ARUN\Desktop\insurance-claims-data-processing-reporting\data\raw\customers.csv" type="V_String" />
+            <Field name="registration_date" size="254" source="File: C:\Users\ARUN\Desktop\insurance-claims-data-processing-reporting\data\raw\customers.csv" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="2">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="222" y="162" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="customer_id" selected="True" />
+            <SelectField field="customer_name" selected="True" />
+            <SelectField field="gender" selected="True" />
+            <SelectField field="date_of_birth" selected="True" type="Date" size="10" />
+            <SelectField field="city" selected="True" />
+            <SelectField field="region" selected="True" />
+            <SelectField field="customer_segment" selected="True" />
+            <SelectField field="registration_date" selected="True" type="Date" size="10" />
+            <SelectField field="*Unknown" selected="False" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name>02 - Schema - Customer Fields</Name>
+          <DefaultAnnotationText>02 - Schema - Customer Fields</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="3">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DataCleansePro.DataCleansePro">
+        <Position x="378" y="162" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <RemoveNullRows value="False" />
+          <RemoveNullColumns value="False" />
+          <RemoveTabsLineBreaksAndDuplicates value="False" />
+          <RemoveLeadingAndTrailingWhitespace value="True" />
+          <RemoveAllWhitespaces value="False" />
+          <RemoveHTMLTags value="False" />
+          <RemoveInvisibleCharacters value="False" />
+          <Fields>
+            <Field value="customer_id" selected="False" />
+            <Field value="customer_name" selected="True" />
+            <Field value="gender" selected="True" />
+            <Field value="date_of_birth" selected="False" />
+            <Field value="city" selected="True" />
+            <Field value="region" selected="True" />
+            <Field value="customer_segment" selected="True" />
+            <Field value="registration_date" selected="False" />
+            <Field value="*Unknown" selected="False" />
+          </Fields>
+          <RemoveLetters value="False" />
+          <RemoveNumbers value="False" />
+          <RemovePunctuation value="False" />
+          <Letters value="" />
+          <Numbers value="" />
+          <Punctuations value="" />
+          <Exceptions value="" />
+          <Checkbox_ReplaceStringColumns value="False" />
+          <Checkbox_ReplaceNumericColumns value="False" />
+          <radioButton_ReplaceNullwithBlanks value="True" />
+          <radioButton_ReplaceBlankswithNulls value="False" />
+          <radioButton_ReplaceNullwithZero value="True" />
+          <radioButton_ReplaceZerowithNulls value="False" />
+          <ReplaceWithBlanks value="False" />
+          <ReplaceWithZero value="False" />
+          <CheckBox_ModifyCase value="False" />
+          <ModifyCase value="none" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name>03 - Clean - Customer Fields</Name>
+          <DefaultAnnotationText>03 - Clean - Customer Fields</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDataCleanse" />
+    </Node>
+    <Node ToolID="4">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="534" y="66" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="IF IsNull([customer_id])&#xA;THEN 0&#xA;ELSE 1&#xA;ENDIF&#xA;" field="customer_id_valid" size="2" type="Int16" enabled="true" />
+            <FormulaField expression="IF IsNull([customer_name])&#xA;OR Trim([customer_name]) = &quot;&quot;&#xA;THEN 0&#xA;ELSE 1&#xA;ENDIF" field="customer_name_valid" size="2" type="Int16" enabled="true" />
+            <FormulaField expression="IF IsNull([gender])&#xA;OR (&#xA;    [gender] != &quot;Male&quot;&#xA;    AND [gender] != &quot;Female&quot;&#xA;    AND [gender] != &quot;Other&quot;&#xA;)&#xA;THEN 0&#xA;ELSE 1&#xA;ENDIF" field="gender_valid" size="2" type="Int16" enabled="true" />
+            <FormulaField expression="IF IsNull([region])&#xA;OR (&#xA;    [region] != &quot;North&quot;&#xA;    AND [region] != &quot;South&quot;&#xA;    AND [region] != &quot;East&quot;&#xA;    AND [region] != &quot;West&quot;&#xA;    AND [region] != &quot;Central&quot;&#xA;)&#xA;THEN 0&#xA;ELSE 1&#xA;ENDIF" field="region_valid" size="2" type="Int16" enabled="true" />
+            <FormulaField expression="IF IsNull([registration_date])&#xA;THEN 0&#xA;ELSE 1&#xA;ENDIF" field="registration_date_valid" size="2" type="Int16" enabled="true" />
+            <FormulaField expression="IF [customer_id_valid] = 1&#xA;AND [customer_name_valid] = 1&#xA;AND [gender_valid] = 1&#xA;AND [region_valid] = 1&#xA;AND [registration_date_valid] = 1&#xA;THEN 1&#xA;ELSE 0&#xA;ENDIF" field="customer_record_valid" size="2" type="Int16" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name>04 - Validate - Customer Rules</Name>
+          <DefaultAnnotationText>04 - Validate - Customer Rules</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="5">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Unique.Unique">
+        <Position x="690" y="258" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <UniqueFields>
+            <Field field="customer_id" />
+          </UniqueFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name>05A - Validate - Duplicate Customer IDs</Name>
+          <DefaultAnnotationText>05A - Validate - Duplicate Customer IDs</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnique" />
+    </Node>
+    <Node ToolID="6">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="690" y="66" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Expression>[customer_record_valid] = 1</Expression>
+          <Mode>Custom</Mode>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name>05 - Filter - Valid Customers</Name>
+          <DefaultAnnotationText>05 - Filter - Valid Customers</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="7">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="834" y="78" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="IF [customer_id_valid] = 0 THEN &quot;MISSING_CUSTOMER_ID&quot;&#xA;ELSEIF [customer_name_valid] = 0 THEN &quot;MISSING_CUSTOMER_NAME&quot;&#xA;ELSEIF [gender_valid] = 0 THEN &quot;INVALID_GENDER&quot;&#xA;ELSEIF [region_valid] = 0 THEN &quot;INVALID_REGION&quot;&#xA;ELSEIF [registration_date_valid] = 0 THEN &quot;INVALID_REGISTRATION_DATE&quot;&#xA;ELSE &quot;UNKNOWN_VALIDATION_ERROR&quot;&#xA;ENDIF" field="issue_type" size="255" type="V_String" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name>06 - QC - Business Rule Issues</Name>
+          <DefaultAnnotationText>06 - QC - Business Rule Issues</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="8">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileOutput.DbFileOutput">
+        <Position x="1086" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <File MaxRecords="" FileFormat="0">C:\Users\ARUN\Desktop\insurance-claims-data-processing-reporting\data\processed\customers_clean.csv</File>
+          <Passwords />
+          <Disable>False</Disable>
+          <FormatSpecificOptions>
+            <LineEndStyle>CRLF</LineEndStyle>
+            <Delimeter>,</Delimeter>
+            <ForceQuotes>False</ForceQuotes>
+            <HeaderRow>True</HeaderRow>
+            <CodePage>28591</CodePage>
+            <WriteBOM>True</WriteBOM>
+            <SuppressBlankFile>False</SuppressBlankFile>
+          </FormatSpecificOptions>
+          <MultiFile value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name>08 - Output - Clean Customers</Name>
+          <DefaultAnnotationText>08 - Output - Clean Customers</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileOutput" />
+    </Node>
+    <Node ToolID="9">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileOutput.DbFileOutput">
+        <Position x="1194" y="270" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <File MaxRecords="" FileFormat="0">C:\Users\ARUN\Desktop\insurance-claims-data-processing-reporting\data\quality_control\customers_qc_exceptions.csv</File>
+          <Passwords />
+          <Disable>False</Disable>
+          <FormatSpecificOptions>
+            <LineEndStyle>CRLF</LineEndStyle>
+            <Delimeter>,</Delimeter>
+            <ForceQuotes>False</ForceQuotes>
+            <HeaderRow>True</HeaderRow>
+            <CodePage>28591</CodePage>
+            <WriteBOM>True</WriteBOM>
+            <SuppressBlankFile>False</SuppressBlankFile>
+          </FormatSpecificOptions>
+          <MultiFile value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name>09 - Output - Customer QC Exceptions</Name>
+          <DefaultAnnotationText>09 - Output - Customer QC Exceptions</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileOutput" />
+    </Node>
+    <Node ToolID="10">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="834" y="270" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="&quot;DUPLICATE_CUSTOMER_ID&quot;" field="issue_type" size="50" type="V_String" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name>06A - QC - Duplicate Issues</Name>
+          <AnnotationText><![CDATA[issue_type = "DUPLICATE_CUSTOMER_ID"
+]]></AnnotationText>
+          <DefaultAnnotationText>06A - QC - Duplicate Issues</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="13">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Union.Union">
+        <Position x="990" y="270" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <ByName_ErrorMode>Warning</ByName_ErrorMode>
+          <ByName_OutputMode>All</ByName_OutputMode>
+          <Mode>ByName</Mode>
+          <SetOutputOrder value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name>07 - Combine - Customer QC Exceptions</Name>
+          <DefaultAnnotationText>07 - Combine - Customer QC Exceptions</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnion" />
+    </Node>
+    <Node ToolID="14">
+      <GuiSettings Plugin="AlteryxGuiToolkit.TextBox.TextBox">
+        <Position x="66" y="126" width="372" height="24" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Text>CUSTOMER DATA INGESTION &amp; STANDARDIZATION</Text>
+          <Font name="Arial" size="8.25" style="0" />
+          <TextColor name="Black" />
+          <FillColor name="White" />
+          <Shape shape="0" />
+          <Justification Justification="4" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="15">
+      <GuiSettings Plugin="AlteryxGuiToolkit.TextBox.TextBox">
+        <Position x="630" y="210" width="228" height="24" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Text>CUSTOMER DATA QUALITY VALIDATION</Text>
+          <Font name="Arial" size="8.25" style="0" />
+          <TextColor name="Black" />
+          <FillColor name="White" />
+          <Shape shape="0" />
+          <Justification Justification="4" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="16">
+      <GuiSettings Plugin="AlteryxGuiToolkit.TextBox.TextBox">
+        <Position x="1074" y="198" width="156" height="36" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Text>PROCESSED DATA &amp; QC EXCEPTIONS</Text>
+          <Font name="Arial" size="8.25" style="0" />
+          <TextColor name="Black" />
+          <FillColor name="White" />
+          <Shape shape="0" />
+          <Justification Justification="4" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="17">
+      <GuiSettings Plugin="AlteryxGuiToolkit.TextBox.TextBox">
+        <Position x="66" y="282" width="300" height="144" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Text>BUSINESS PURPOSE
+
+Prepare customer master data for downstream insurance
+claims analysis while identifying data-quality issues
+before reporting and KPI calculation.</Text>
+          <Font name="Arial" size="12" style="0" />
+          <TextColor name="Black" />
+          <FillColor name="White" />
+          <Shape shape="0" />
+          <Justification Justification="4" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+  </Nodes>
+  <Connections>
+    <Connection>
+      <Origin ToolID="1" Connection="Output" />
+      <Destination ToolID="2" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="2" Connection="Output" />
+      <Destination ToolID="3" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="3" Connection="Output" />
+      <Destination ToolID="4" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="3" Connection="Output" />
+      <Destination ToolID="5" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="4" Connection="Output" />
+      <Destination ToolID="6" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="5" Connection="Duplicates" />
+      <Destination ToolID="10" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="6" Connection="False" />
+      <Destination ToolID="7" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="6" Connection="True" />
+      <Destination ToolID="8" Connection="Input" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="7" Connection="Output" />
+      <Destination ToolID="13" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="10" Connection="Output" />
+      <Destination ToolID="13" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="13" Connection="Output" />
+      <Destination ToolID="9" Connection="Input" />
+    </Connection>
+  </Connections>
+  <Properties>
+    <Memory default="True" />
+    <GlobalRecordLimit value="0" />
+    <TempFiles default="True" />
+    <Annotation on="True" includeToolName="False" />
+    <ConvErrorLimit value="10" />
+    <ConvErrorLimit_Stop value="False" />
+    <CancelOnError value="False" />
+    <DisableBrowse value="False" />
+    <EnablePerformanceProfiling value="False" />
+    <RunWithE2 value="True" />
+    <DefaultTZ value="Local" />
+    <PredictiveToolsCodePage value="1252" />
+    <DisableAllOutput value="False" />
+    <ShowAllMacroMessages value="False" />
+    <ShowConnectionStatusIsOn value="True" />
+    <ShowConnectionStatusOnlyWhenRunning value="True" />
+    <ZoomLevel value="0" />
+    <LayoutType>Horizontal</LayoutType>
+    <IsTemplate value="False" />
+    <MetaInfo>
+      <NameIsFileName value="True" />
+      <Name>insurance_claims_etl</Name>
+      <Description>Insurance Claims Data Processing &amp; Reporting
+
+Purpose:
+Clean, validate, transform, and integrate customer, policy,
+claim, and payment datasets for downstream SQL analysis
+and Power BI reporting.
+
+Source:
+data/raw/
+
+Primary outputs:
+data/processed/
+data/quality_control/
+data/reporting/</Description>
+      <RootToolName />
+      <ToolVersion />
+      <ToolInDb value="False" />
+      <CategoryName />
+      <SearchTags />
+      <Author />
+      <Company />
+      <Copyright />
+      <DescriptionLink actual="" displayed="" />
+      <Example>
+        <Description />
+        <File />
+      </Example>
+      <WorkflowId value="77c6de8a-ef37-4f82-a11f-6e840daec67b" />
+      <Telemetry>
+        <PreviousWorkflowId value="5ab0c77f-9fac-4b06-959c-d7da8baabf95" />
+        <OriginWorkflowId value="2b07f11b-1fcf-4631-b526-5de0dde6b9ca" />
+      </Telemetry>
+      <PlatformWorkflowId value="" />
+    </MetaInfo>
+    <Events>
+      <Enabled value="True" />
+    </Events>
+  </Properties>
+</AlteryxDocument>
