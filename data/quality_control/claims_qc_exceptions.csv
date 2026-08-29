@@ -1,227 +1,238 @@
-claim_id,policy_id,customer_id,claim_date,claim_type,claim_amount,claim_status,settlement_date,description,issue_type,claim_id_valid,claim_amount_valid,claim_status_valid,settlement_date_valid,settled_date_required,claim_record_valid
-CLM00156,POL02579,CUST00945,2023-04-25,Vehicle Damage,415143.6,Under Review,,Vehicle Damage claim for auto insurance,DUPLICATE_CLAIM_ID,,,,,,
-CLM00179,POL01010,CUST00364,2024-06-28,Property Damage,384136.55,Settled,2024-08-20,Property Damage claim for home insurance,DUPLICATE_CLAIM_ID,,,,,,
-CLM00588,POL00307,CUST00661,2024-07-14,Vehicle Damage,29748.89,Under Review,,Vehicle Damage claim for auto insurance,DUPLICATE_CLAIM_ID,,,,,,
-CLM00795,POL01577,CUST00279,2024-11-17,Lost Baggage,117487.44,Settled,2024-12-15,Lost Baggage claim for travel insurance,DUPLICATE_CLAIM_ID,,,,,,
-CLM01071,POL02005,CUST00268,2023-07-16,Theft,128319.73,Approved,,Theft claim for auto insurance,DUPLICATE_CLAIM_ID,,,,,,
-CLM01167,POL02934,CUST00055,2025-09-23,Theft,10512.6,Settled,2025-10-13,Theft claim for auto insurance,DUPLICATE_CLAIM_ID,,,,,,
-CLM01871,POL01837,CUST00547,2025-02-08,Medical Treatment,19060.86,Under Review,,Medical Treatment claim for health insurance,DUPLICATE_CLAIM_ID,,,,,,
-CLM02221,POL02809,CUST00415,2023-11-06,Theft,51122.91,Submitted,,Theft claim for auto insurance,DUPLICATE_CLAIM_ID,,,,,,
-CLM02547,POL01025,CUST01606,2025-11-25,Hospitalization,394949.27,Submitted,,Hospitalization claim for health insurance,DUPLICATE_CLAIM_ID,,,,,,
-CLM02853,POL02320,CUST01404,2024-04-16,Medical Treatment,536365.2,Approved,,Medical Treatment claim for health insurance,DUPLICATE_CLAIM_ID,,,,,,
-CLM03488,POL02955,CUST00192,2025-01-04,Emergency,139277.19,Settled,2025-02-24,Emergency claim for health insurance,DUPLICATE_CLAIM_ID,,,,,,
-CLM03643,POL01164,CUST01849,2023-01-28,Vehicle Damage,74014.33,Under Review,,Vehicle Damage claim for auto insurance,DUPLICATE_CLAIM_ID,,,,,,
-CLM03691,POL02597,CUST00771,2025-09-15,Hospitalization,76396.08,Submitted,,Hospitalization claim for health insurance,DUPLICATE_CLAIM_ID,,,,,,
-CLM03802,POL01824,CUST01170,2024-05-19,Death Benefit,319838.25,Settled,2024-06-22,Death Benefit claim for life insurance,DUPLICATE_CLAIM_ID,,,,,,
-CLM04724,POL00093,CUST00196,2023-05-05,Medical Treatment,568748.16,Approved,,Medical Treatment claim for health insurance,DUPLICATE_CLAIM_ID,,,,,,
-CLM00011,POL02545,CUST01595,2024-06-29,Hospitalization,261455.69,Unknown,2024-07-04,Hospitalization claim for health insurance,INVALID_CLAIM_STATUS,1,1,0,1,1,0
-CLM00200,POL01657,CUST00293,2023-09-30,Medical Treatment,81787.2,Settled,,Medical Treatment claim for health insurance,MISSING_SETTLEMENT_DATE,1,1,1,1,0,0
-CLM00225,POL00611,CUST01582,2023-06-13,Theft,610525.8,Unknown,2023-08-25,Theft claim for home insurance,INVALID_CLAIM_STATUS,1,1,0,1,1,0
-CLM00244,POL01036,CUST01204,2025-11-23,Fire,73941.15,Under Review,2025-11-13,Fire claim for home insurance,INVALID_SETTLEMENT_DATE,1,1,1,0,1,0
-CLM00425,POL00336,CUST00369,2023-07-12,Medical Emergency,-113303.14,Settled,2023-08-27,Medical Emergency claim for travel insurance,INVALID_CLAIM_AMOUNT,1,0,1,1,1,0
-CLM00642,POL00093,CUST00196,2024-09-25,Hospitalization,-321912.84,Settled,2024-12-18,Hospitalization claim for health insurance,INVALID_CLAIM_AMOUNT,1,0,1,1,1,0
-CLM00885,POL00946,CUST00315,2024-03-26,Vehicle Damage,-110888.07,Submitted,,Vehicle Damage claim for auto insurance,INVALID_CLAIM_AMOUNT,1,0,1,1,1,0
-CLM00899,POL02744,CUST01672,2023-12-21,Trip Cancellation,16400.26,Unknown,,Trip Cancellation claim for travel insurance,INVALID_CLAIM_STATUS,1,1,0,1,1,0
-CLM00934,POL00042,CUST01642,2023-12-20,Trip Cancellation,-5340.63,Settled,2024-01-06,Trip Cancellation claim for travel insurance,INVALID_CLAIM_AMOUNT,1,0,1,1,1,0
-CLM01124,POL01563,CUST01665,2024-07-20,Theft,99084.14,Unknown,,Theft claim for auto insurance,INVALID_CLAIM_STATUS,1,1,0,1,1,0
-CLM01194,POL02960,CUST01144,2023-02-28,Hospitalization,379427.11,Settled,2023-02-18,Hospitalization claim for health insurance,INVALID_SETTLEMENT_DATE,1,1,1,0,1,0
-CLM01448,POL00289,CUST01394,2025-12-15,Medical Treatment,67513.78,Settled,,Medical Treatment claim for health insurance,MISSING_SETTLEMENT_DATE,1,1,1,1,0,0
-CLM01713,POL02119,CUST00224,2024-05-07,Critical Illness,-576127.63,Settled,2024-07-30,Critical Illness claim for life insurance,INVALID_CLAIM_AMOUNT,1,0,1,1,1,0
-CLM02150,POL02891,CUST00952,2023-07-31,Trip Cancellation,72658.35,Settled,2023-07-21,Trip Cancellation claim for travel insurance,INVALID_SETTLEMENT_DATE,1,1,1,0,1,0
-CLM02264,POL02512,CUST01103,2025-10-08,Hospitalization,-289814.03,Settled,2025-12-21,Hospitalization claim for health insurance,INVALID_CLAIM_AMOUNT,1,0,1,1,1,0
-CLM02396,POL00804,CUST00317,2023-02-01,Fire,-19563.3,Settled,2023-03-23,Fire claim for home insurance,INVALID_CLAIM_AMOUNT,1,0,1,1,1,0
-CLM02472,POL00797,CUST01870,2024-08-23,Accident,451194.67,Unknown,2024-10-19,Accident claim for auto insurance,INVALID_CLAIM_STATUS,1,1,0,1,1,0
-CLM02850,POL01562,CUST00434,2025-01-22,Vehicle Damage,-37121.24,Settled,2025-03-22,Vehicle Damage claim for auto insurance,INVALID_CLAIM_AMOUNT,1,0,1,1,1,0
-CLM02851,POL00881,CUST01884,2024-01-19,Vehicle Damage,13204.97,Under Review,2024-01-09,Vehicle Damage claim for auto insurance,INVALID_SETTLEMENT_DATE,1,1,1,0,1,0
-CLM03117,POL02262,CUST01877,2025-08-15,Emergency,41799.85,Settled,2025-08-05,Emergency claim for health insurance,INVALID_SETTLEMENT_DATE,1,1,1,0,1,0
-CLM03330,POL02645,CUST00058,2024-05-12,Lost Baggage,41690.56,Unknown,2024-06-11,Lost Baggage claim for travel insurance,INVALID_CLAIM_STATUS,1,1,0,1,1,0
-CLM03564,POL02485,CUST01766,2025-06-27,Property Damage,-74708.39,Approved,,Property Damage claim for home insurance,INVALID_CLAIM_AMOUNT,1,0,1,1,1,0
-CLM03653,POL02250,CUST01094,2023-11-21,Theft,-30548.96,Settled,2024-01-06,Theft claim for home insurance,INVALID_CLAIM_AMOUNT,1,0,1,1,1,0
-CLM04037,POL00350,CUST01140,2024-03-28,Property Damage,380508.1,Settled,,Property Damage claim for home insurance,MISSING_SETTLEMENT_DATE,1,1,1,1,0,0
-CLM04275,POL00659,CUST00650,2023-06-12,Medical Treatment,509989.87,Unknown,,Medical Treatment claim for health insurance,INVALID_CLAIM_STATUS,1,1,0,1,1,0
-CLM04539,POL00085,CUST01297,2024-11-22,Fire,545234.92,Settled,,Fire claim for home insurance,MISSING_SETTLEMENT_DATE,1,1,1,1,0,0
-CLM04587,POL00280,CUST01756,2023-10-31,Accident,62147.77,Unknown,,Accident claim for auto insurance,INVALID_CLAIM_STATUS,1,1,0,1,1,0
-CLM04638,POL02487,CUST01256,2024-05-07,Accident,244305.66,Settled,,Accident claim for auto insurance,MISSING_SETTLEMENT_DATE,1,1,1,1,0,0
-CLM00419,POL01799,CUST00573,2025-02-12,Medical Treatment,111056.69,Settled,2025-02-17,Medical Treatment claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00677,POL01799,CUST00573,2025-03-01,Emergency,139921.84,Rejected,,Emergency claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM01800,POL01799,CUST00573,2025-02-08,Hospitalization,10035.55,Settled,2025-03-19,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM02056,POL01799,CUST00573,2023-05-21,Hospitalization,37105.33,Settled,2023-08-13,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM02367,POL01799,CUST00573,2024-07-08,Medical Treatment,476400.49,Approved,,Medical Treatment claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM01767,POL00798,CUST01315,2023-03-04,Theft,219655.16,Approved,,Theft claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03089,POL00798,CUST01315,2023-06-12,Fire,560072.75,Settled,2023-07-25,Fire claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00404,POL01849,CUST01810,2024-06-05,Theft,25296.79,Under Review,,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03289,POL01849,CUST01810,2025-09-16,Vehicle Damage,329048.55,Settled,2025-10-17,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03291,POL01849,CUST01810,2024-02-09,Accident,191334.65,Approved,,Accident claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03400,POL01849,CUST01810,2023-02-05,Theft,62284.19,Submitted,,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00496,POL02895,CUST00768,2025-08-30,Accident,22024.87,Settled,2025-11-25,Accident claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM02315,POL02895,CUST00768,2025-04-28,Vehicle Damage,18448.5,Submitted,,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00155,POL01405,CUST00202,2023-04-14,Fire,15087.59,Approved,,Fire claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03042,POL01405,CUST00202,2025-06-27,Theft,282812.32,Rejected,,Theft claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00796,POL00348,CUST01321,2023-04-14,Vehicle Damage,278030.44,Submitted,,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM01088,POL00348,CUST01321,2024-11-13,Accident,468040.12,Settled,2024-12-14,Accident claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM01195,POL00348,CUST01321,2023-01-27,Theft,310548.41,Settled,2023-04-03,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00728,,CUST00354,2024-02-18,Death Benefit,135764.49,Submitted,,Death Benefit claim for life insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM01468,,CUST00261,2023-09-25,Property Damage,24726.07,Settled,2023-12-09,Property Damage claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM02022,,CUST01800,2024-10-18,Emergency,364424.25,Submitted,,Emergency claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM02403,,CUST01754,2023-07-08,Hospitalization,341879.67,Settled,2023-10-02,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM02435,,CUST01672,2023-06-20,Theft,130581.25,Approved,,Theft claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03928,,CUST01593,2024-08-21,Vehicle Damage,446337.67,Settled,2024-10-24,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM04116,,CUST01994,2024-09-09,Accident,241550.87,Rejected,,Accident claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM04426,,CUST01275,2025-04-09,Property Damage,547840.87,Settled,2025-05-03,Property Damage claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM04008,POL00239,CUST00207,2025-10-20,Medical Treatment,13717.64,Under Review,,Medical Treatment claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00482,POL02669,CUST01049,2024-07-20,Vehicle Damage,170796.1,Settled,2024-09-09,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00616,POL02669,CUST01049,2023-01-10,Accident,46762.18,Settled,2023-01-31,Accident claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03223,POL02669,CUST01049,2025-06-04,Vehicle Damage,214745.33,Settled,2025-07-21,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM04343,POL02669,CUST01049,2023-01-14,Vehicle Damage,495613.32,Settled,2023-03-17,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00670,POL01533,CUST01659,2024-11-29,Accident,424150.07,Under Review,,Accident claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00810,POL01533,CUST01659,2025-04-10,Theft,99400.14,Settled,2025-04-27,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00820,POL01533,CUST01659,2023-01-02,Theft,51617.53,Settled,2023-02-16,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03344,POL01533,CUST01659,2025-01-16,Theft,10506.62,Approved,,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM01390,POL00891,CUST00134,2024-04-19,Emergency,245061.51,Settled,2024-05-20,Emergency claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM02685,POL00891,CUST00134,2025-06-24,Emergency,61973.24,Under Review,,Emergency claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM04779,POL00891,CUST00134,2025-09-13,Medical Treatment,127535.84,Settled,2025-11-20,Medical Treatment claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03123,POL01527,CUST01410,2023-08-18,Lost Baggage,15017.7,Submitted,,Lost Baggage claim for travel insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03177,POL01527,CUST01410,2025-07-03,Medical Emergency,10176.47,Settled,2025-09-18,Medical Emergency claim for travel insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03857,POL01527,CUST01410,2025-12-08,Trip Cancellation,27800.26,Under Review,,Trip Cancellation claim for travel insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM04800,POL01480,CUST00386,2024-09-05,Theft,219670.26,Approved,,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM04972,POL01480,CUST00386,2025-06-07,Vehicle Damage,357793.98,Under Review,,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03875,POL00105,CUST00192,2023-03-16,Vehicle Damage,33554.1,Approved,,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM01190,POL01299,CUST01151,2024-12-17,Accident,52712.12,Under Review,,Accident claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM04298,POL01299,CUST01151,2025-11-27,Theft,199194.58,Settled,2025-12-31,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM04918,POL01299,CUST01151,2025-03-10,Theft,110508.42,Settled,2025-04-08,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM01026,POL02828,CUST00917,2023-12-11,Medical Emergency,88923.83,Settled,2024-01-19,Medical Emergency claim for travel insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM01792,POL02828,CUST00917,2025-04-13,Medical Emergency,19957.26,Settled,2025-07-04,Medical Emergency claim for travel insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00422,POL02336,CUST01214,2023-10-01,Death Benefit,201053.14,Settled,2023-10-11,Death Benefit claim for life insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM04906,POL00777,CUST00202,2025-12-08,Hospitalization,89548.92,Settled,2025-12-30,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00619,POL00564,CUST00609,2025-07-28,Medical Treatment,432117.26,Settled,2025-08-05,Medical Treatment claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM01376,POL01101,CUST01804,2024-02-12,Theft,155668.53,Settled,2024-03-26,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00324,POL00410,CUST01215,2023-12-12,Vehicle Damage,196532.32,Approved,,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03869,POL00410,CUST01215,2023-09-18,Accident,10258.47,Settled,2023-10-27,Accident claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00216,POL02917,CUST01534,2024-02-12,Emergency,10011.26,Rejected,,Emergency claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM04154,POL02917,CUST01534,2025-12-12,Hospitalization,296729.11,Rejected,,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00649,POL02781,CUST00651,2023-06-14,Theft,154552.06,Settled,2023-08-11,Theft claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03492,POL02781,CUST00651,2025-01-28,Fire,24768.64,Rejected,,Fire claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM01729,POL02857,CUST00202,2024-10-16,Theft,222083.98,Settled,2024-12-22,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00763,POL00677,CUST00682,2023-09-18,Trip Cancellation,53686.44,Settled,2023-10-24,Trip Cancellation claim for travel insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM04791,POL00677,CUST00682,2025-05-13,Trip Cancellation,6323.93,Settled,2025-06-29,Trip Cancellation claim for travel insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM01607,POL01973,CUST00522,2023-08-24,Accident,33182.17,Under Review,,Accident claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00485,POL00517,CUST00562,2025-02-24,Theft,77417.3,Approved,,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00036,POL01925,CUST00783,2024-07-29,Hospitalization,232651.11,Settled,2024-09-29,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00438,POL01925,CUST00783,2024-08-13,Emergency,48611.28,Settled,2024-10-18,Emergency claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM01378,POL01925,CUST00783,2025-04-16,Medical Treatment,128751.03,Settled,2025-06-01,Medical Treatment claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM01623,POL01925,CUST00783,2024-09-14,Emergency,149471.51,Settled,2024-12-13,Emergency claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00579,POL02364,CUST01159,2024-04-14,Property Damage,223884.25,Under Review,,Property Damage claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM04064,POL00253,CUST00254,2023-07-05,Critical Illness,729578.81,Settled,2023-10-03,Critical Illness claim for life insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM04091,POL00253,CUST00254,2025-09-19,Critical Illness,900302.49,Settled,2025-12-13,Critical Illness claim for life insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM01292,POL01608,CUST01366,2023-07-15,Fire,210307.89,Settled,2023-09-05,Fire claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03276,POL01608,CUST01366,2023-01-26,Property Damage,111152.45,Settled,2023-02-27,Property Damage claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03528,POL01608,CUST01366,2023-01-21,Property Damage,42688.88,Settled,2023-04-14,Property Damage claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM01771,POL01368,CUST01472,2023-07-16,Trip Cancellation,23652.86,Approved,,Trip Cancellation claim for travel insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM01529,POL00126,CUST01810,2023-09-15,Trip Cancellation,102854.88,Approved,,Trip Cancellation claim for travel insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00110,POL02952,CUST00614,2024-01-19,Theft,421464.74,Rejected,,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00979,POL02952,CUST00614,2025-03-31,Vehicle Damage,11398.75,Settled,2025-05-17,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM04186,POL02952,CUST00614,2023-12-24,Accident,57374.79,Settled,2024-03-08,Accident claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM02493,POL02071,CUST01611,2024-10-05,Hospitalization,11242.45,Settled,2024-10-28,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03586,POL02071,CUST01611,2025-02-13,Medical Treatment,12702.83,Under Review,,Medical Treatment claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03303,POL02530,CUST00939,2023-09-25,Hospitalization,86892.17,Submitted,,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM01363,POL01529,CUST00996,2023-02-11,Medical Treatment,373227.73,Approved,,Medical Treatment claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM01291,POL02461,CUST00651,2024-07-07,Vehicle Damage,467628.81,Settled,2024-08-20,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03952,POL00472,CUST00207,2023-03-14,Theft,357696.92,Settled,2023-05-08,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM04489,POL02674,CUST00081,2024-10-26,Death Benefit,856544.99,Submitted,,Death Benefit claim for life insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM02765,POL00215,CUST00774,2023-05-21,Theft,89788.97,Approved,,Theft claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM01909,POL01690,CUST00202,2025-01-11,Property Damage,376557.24,Submitted,,Property Damage claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00136,POL00765,CUST00958,2024-10-08,Theft,14604.06,Submitted,,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM01375,POL00765,CUST00958,2023-01-22,Accident,376494.19,Settled,2023-02-25,Accident claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM04206,POL00765,CUST00958,2025-12-20,Vehicle Damage,24459.72,Approved,,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM01279,POL02135,CUST01805,2024-03-06,Lost Baggage,106181.03,Approved,,Lost Baggage claim for travel insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM01904,POL02135,CUST01805,2024-08-07,Trip Cancellation,16776.08,Approved,,Trip Cancellation claim for travel insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03590,POL00496,CUST01347,2023-03-27,Accident,289827.54,Settled,2023-04-02,Accident claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM01840,POL00734,CUST00786,2024-11-06,Trip Cancellation,54649.78,Settled,2024-12-21,Trip Cancellation claim for travel insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM02232,POL00521,CUST00909,2023-07-13,Emergency,163344.21,Settled,2023-09-09,Emergency claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03035,POL00521,CUST00909,2025-04-26,Hospitalization,20187.67,Under Review,,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM04588,POL00521,CUST00909,2023-04-05,Emergency,593140.68,Settled,2023-05-29,Emergency claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM01755,POL02331,CUST00643,2023-04-08,Property Damage,45152.12,Submitted,,Property Damage claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM02577,POL02331,CUST00643,2024-11-08,Fire,261472.95,Approved,,Fire claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03805,POL02331,CUST00643,2024-08-02,Fire,460993.78,Settled,2024-10-11,Fire claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03845,POL02331,CUST00643,2024-10-24,Theft,216109.44,Settled,2024-10-30,Theft claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM04890,POL02331,CUST00643,2025-01-24,Property Damage,31904.82,Settled,2025-03-30,Property Damage claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM04714,POL02431,CUST00522,2025-07-26,Death Benefit,104468.96,Settled,2025-08-25,Death Benefit claim for life insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03108,POL00730,CUST00996,2025-02-27,Fire,523191.53,Settled,2025-04-23,Fire claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03159,POL00730,CUST00996,2024-03-10,Theft,530048.9,Settled,2024-05-19,Theft claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03504,POL00730,CUST00996,2025-09-15,Fire,127560.58,Settled,2025-09-21,Fire claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00313,POL02868,CUST00786,2025-12-31,Accident,10452.74,Settled,2025-12-31,Accident claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM02585,POL02868,CUST00786,2023-11-10,Theft,20664.22,Settled,2023-12-31,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03347,POL01160,CUST00879,2023-10-29,Hospitalization,13543.34,Settled,2023-12-06,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM04486,POL01369,CUST00835,2024-01-22,Vehicle Damage,233696.25,Settled,2024-03-12,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM01172,POL00352,CUST00249,2023-07-21,Trip Cancellation,28973.05,Settled,2023-10-10,Trip Cancellation claim for travel insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM04974,POL00352,CUST00249,2023-02-25,Trip Cancellation,137165.6,Settled,2023-04-24,Trip Cancellation claim for travel insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM01181,POL02936,CUST01802,2025-02-19,Emergency,200670.51,Rejected,,Emergency claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03085,POL02936,CUST01802,2023-04-15,Medical Treatment,327221.67,Submitted,,Medical Treatment claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03488,POL00648,CUST01914,2024-01-27,Vehicle Damage,115077.4,Under Review,,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03864,POL00320,CUST01293,2023-07-17,Hospitalization,10304.01,Settled,2023-10-09,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM02736,POL01082,CUST01810,2023-12-24,Medical Treatment,11188.59,Settled,2024-01-11,Medical Treatment claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM04153,POL01082,CUST01810,2025-10-27,Emergency,12250.36,Settled,2025-12-31,Emergency claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM02092,POL00149,CUST01239,2023-03-04,Medical Treatment,77262.54,Settled,2023-05-10,Medical Treatment claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00285,POL00494,CUST00260,2023-10-17,Hospitalization,34801.9,Settled,2023-12-30,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00263,POL02612,CUST00926,2025-08-27,Medical Emergency,42175.06,Rejected,,Medical Emergency claim for travel insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00124,POL00382,CUST00829,2023-11-06,Hospitalization,168672.12,Approved,,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM02608,POL00382,CUST00829,2024-04-28,Emergency,195365.31,Rejected,,Emergency claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM02133,POL02288,CUST00386,2025-04-23,Vehicle Damage,316367.22,Settled,2025-04-30,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM04699,POL02288,CUST00386,2025-04-24,Theft,483439.64,Submitted,,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00743,POL00957,CUST00770,2024-09-06,Medical Treatment,16691.34,Approved,,Medical Treatment claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM04701,POL01485,CUST01611,2023-04-17,Lost Baggage,126110.07,Under Review,,Lost Baggage claim for travel insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00529,POL00557,CUST01840,2025-10-07,Vehicle Damage,32969.55,Submitted,,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03569,POL00557,CUST01840,2024-06-17,Theft,338432.71,Under Review,,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM01789,POL00823,CUST00202,2023-09-26,Hospitalization,228929.18,Settled,2023-11-17,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00666,POL01229,CUST00386,2024-06-15,Theft,68180.2,Settled,2024-08-23,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM01465,POL01229,CUST00386,2025-07-31,Accident,14483.33,Submitted,,Accident claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM01483,POL01229,CUST00386,2024-12-02,Theft,199960.98,Settled,2025-02-08,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM02746,POL01229,CUST00386,2023-09-10,Accident,81324.54,Settled,2023-11-27,Accident claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03865,POL01964,CUST00001,2024-12-08,Hospitalization,64241.11,Settled,2025-02-23,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM04741,POL01964,CUST00001,2024-03-08,Emergency,363047.34,Under Review,,Emergency claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM02499,POL02179,CUST00768,2025-08-29,Medical Emergency,6801.36,Settled,2025-09-09,Medical Emergency claim for travel insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM01820,POL02119,CUST00224,2024-05-25,Critical Illness,570536.36,Settled,2024-06-25,Critical Illness claim for life insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03695,POL02748,CUST00757,2025-10-20,Property Damage,59445.91,Settled,2025-12-04,Property Damage claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00181,POL00582,CUST00651,2025-03-10,Vehicle Damage,12641.97,Settled,2025-04-27,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00861,POL00582,CUST00651,2023-03-06,Theft,10277.07,Settled,2023-04-19,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM02461,POL00582,CUST00651,2023-12-22,Accident,74863.63,Settled,2024-03-08,Accident claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00711,POL99999,CUST01896,2023-06-08,Property Damage,568521.61,Approved,,Property Damage claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00988,POL99999,CUST00164,2024-12-22,Fire,473323.15,Settled,2025-02-18,Fire claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM01001,POL99999,CUST00418,2025-05-12,Hospitalization,282882.19,Settled,2025-07-26,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM02496,POL99999,CUST00058,2025-03-19,Theft,48727.43,Rejected,,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM02652,POL99999,CUST01268,2025-09-30,Emergency,216106.38,Settled,2025-11-09,Emergency claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03837,POL99999,CUST01036,2024-10-17,Hospitalization,529670.85,Settled,2024-12-16,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03978,POL99999,CUST01794,2025-06-21,Theft,117695.06,Submitted,,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM04402,POL99999,CUST01083,2025-06-27,Critical Illness,105127.54,Settled,2025-09-07,Critical Illness claim for life insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM04678,POL99999,CUST00476,2023-06-09,Theft,338310.88,Settled,2023-06-29,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM04968,POL99999,CUST00997,2024-07-21,Theft,196012.35,Submitted,,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00959,POL02994,CUST00614,2024-08-09,Accident,23481.83,Under Review,,Accident claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03612,POL02994,CUST00614,2024-05-02,Vehicle Damage,352426.77,Under Review,,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM04108,POL02994,CUST00614,2024-10-28,Vehicle Damage,421410.77,Submitted,,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM04373,POL02994,CUST00614,2023-09-23,Accident,121404.16,Settled,2023-11-17,Accident claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00170,POL00705,CUST01482,2023-08-29,Emergency,298515.09,Submitted,,Emergency claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM02180,POL00705,CUST01482,2025-12-20,Hospitalization,570973.93,Settled,2025-12-25,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM02210,POL00705,CUST01482,2025-10-15,Emergency,28424.4,Approved,,Emergency claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM02899,POL00705,CUST01482,2025-08-25,Hospitalization,286545.8,Under Review,,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03891,POL00705,CUST01482,2024-07-31,Emergency,45910.38,Submitted,,Emergency claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM04133,POL00705,CUST01482,2025-07-06,Hospitalization,484353.57,Approved,,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03744,POL02982,CUST00760,2024-04-29,Fire,355284.48,Submitted,,Fire claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM04364,POL02213,CUST01775,2023-07-24,Vehicle Damage,314855.23,Submitted,,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM01519,POL02793,CUST00227,2024-03-10,Vehicle Damage,306492.22,Settled,2024-04-07,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM02025,POL02793,CUST00227,2025-04-06,Theft,10219.72,Settled,2025-06-07,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM01627,POL00692,CUST01186,2023-08-01,Medical Treatment,10055.6,Settled,2023-08-16,Medical Treatment claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM02260,POL02028,CUST01541,2023-02-17,Death Benefit,443934.88,Settled,2023-03-31,Death Benefit claim for life insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00005,POL01289,CUST00439,2024-07-04,Theft,99928.28,Approved,,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM01489,POL01289,CUST00439,2024-08-23,Theft,175508.75,Rejected,,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03498,POL01289,CUST00439,2025-09-22,Vehicle Damage,55335.26,Settled,2025-11-30,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM04813,POL01289,CUST00439,2025-04-15,Theft,269833.48,Settled,2025-04-21,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00128,POL01827,CUST01472,2023-03-11,Emergency,585618.82,Rejected,,Emergency claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM04606,POL01095,CUST01287,2025-11-06,Trip Cancellation,47586.23,Under Review,,Trip Cancellation claim for travel insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM01417,POL01003,CUST01396,2025-06-28,Hospitalization,274914.21,Submitted,,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM01664,POL01754,CUST01345,2025-02-05,Accident,35653.87,Settled,2025-04-12,Accident claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM02324,POL01754,CUST01345,2024-11-29,Vehicle Damage,100801.19,Settled,2025-02-06,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00437,POL02755,CUST01805,2024-12-04,Hospitalization,323212.53,Settled,2025-01-12,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM00788,POL02755,CUST01805,2024-04-25,Medical Treatment,486414.82,Settled,2024-05-27,Medical Treatment claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM02710,POL00733,CUST01991,2024-09-06,Hospitalization,97774.28,Settled,2024-11-30,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM02942,POL00733,CUST01991,2024-06-09,Emergency,398328.7,Settled,2024-07-11,Emergency claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
-CLM03082,POL00733,CUST01991,2025-10-17,Hospitalization,117166.47,Submitted,,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1
+claim_id,policy_id,customer_id,claim_date,claim_type,claim_amount,claim_status,settlement_date,description,issue_type,claim_id_valid,claim_amount_valid,claim_status_valid,settlement_date_valid,settled_date_required,claim_record_valid,Right_customer_id,customer_policy_match
+CLM00156,POL02579,CUST00945,2023-04-25,Vehicle Damage,415143.6,Under Review,,Vehicle Damage claim for auto insurance,DUPLICATE_CLAIM_ID,,,,,,,,
+CLM00179,POL01010,CUST00364,2024-06-28,Property Damage,384136.55,Settled,2024-08-20,Property Damage claim for home insurance,DUPLICATE_CLAIM_ID,,,,,,,,
+CLM00588,POL00307,CUST00661,2024-07-14,Vehicle Damage,29748.89,Under Review,,Vehicle Damage claim for auto insurance,DUPLICATE_CLAIM_ID,,,,,,,,
+CLM00795,POL01577,CUST00279,2024-11-17,Lost Baggage,117487.44,Settled,2024-12-15,Lost Baggage claim for travel insurance,DUPLICATE_CLAIM_ID,,,,,,,,
+CLM01071,POL02005,CUST00268,2023-07-16,Theft,128319.73,Approved,,Theft claim for auto insurance,DUPLICATE_CLAIM_ID,,,,,,,,
+CLM01167,POL02934,CUST00055,2025-09-23,Theft,10512.6,Settled,2025-10-13,Theft claim for auto insurance,DUPLICATE_CLAIM_ID,,,,,,,,
+CLM01871,POL01837,CUST00547,2025-02-08,Medical Treatment,19060.86,Under Review,,Medical Treatment claim for health insurance,DUPLICATE_CLAIM_ID,,,,,,,,
+CLM02221,POL02809,CUST00415,2023-11-06,Theft,51122.91,Submitted,,Theft claim for auto insurance,DUPLICATE_CLAIM_ID,,,,,,,,
+CLM02547,POL01025,CUST01606,2025-11-25,Hospitalization,394949.27,Submitted,,Hospitalization claim for health insurance,DUPLICATE_CLAIM_ID,,,,,,,,
+CLM02853,POL02320,CUST01404,2024-04-16,Medical Treatment,536365.2,Approved,,Medical Treatment claim for health insurance,DUPLICATE_CLAIM_ID,,,,,,,,
+CLM03488,POL02955,CUST00192,2025-01-04,Emergency,139277.19,Settled,2025-02-24,Emergency claim for health insurance,DUPLICATE_CLAIM_ID,,,,,,,,
+CLM03643,POL01164,CUST01849,2023-01-28,Vehicle Damage,74014.33,Under Review,,Vehicle Damage claim for auto insurance,DUPLICATE_CLAIM_ID,,,,,,,,
+CLM03691,POL02597,CUST00771,2025-09-15,Hospitalization,76396.08,Submitted,,Hospitalization claim for health insurance,DUPLICATE_CLAIM_ID,,,,,,,,
+CLM03802,POL01824,CUST01170,2024-05-19,Death Benefit,319838.25,Settled,2024-06-22,Death Benefit claim for life insurance,DUPLICATE_CLAIM_ID,,,,,,,,
+CLM04724,POL00093,CUST00196,2023-05-05,Medical Treatment,568748.16,Approved,,Medical Treatment claim for health insurance,DUPLICATE_CLAIM_ID,,,,,,,,
+CLM00011,POL02545,CUST01595,2024-06-29,Hospitalization,261455.69,Unknown,2024-07-04,Hospitalization claim for health insurance,INVALID_CLAIM_STATUS,1,1,0,1,1,0,,
+CLM00200,POL01657,CUST00293,2023-09-30,Medical Treatment,81787.2,Settled,,Medical Treatment claim for health insurance,MISSING_SETTLEMENT_DATE,1,1,1,1,0,0,,
+CLM00225,POL00611,CUST01582,2023-06-13,Theft,610525.8,Unknown,2023-08-25,Theft claim for home insurance,INVALID_CLAIM_STATUS,1,1,0,1,1,0,,
+CLM00244,POL01036,CUST01204,2025-11-23,Fire,73941.15,Under Review,2025-11-13,Fire claim for home insurance,INVALID_SETTLEMENT_DATE,1,1,1,0,1,0,,
+CLM00425,POL00336,CUST00369,2023-07-12,Medical Emergency,-113303.14,Settled,2023-08-27,Medical Emergency claim for travel insurance,INVALID_CLAIM_AMOUNT,1,0,1,1,1,0,,
+CLM00642,POL00093,CUST00196,2024-09-25,Hospitalization,-321912.84,Settled,2024-12-18,Hospitalization claim for health insurance,INVALID_CLAIM_AMOUNT,1,0,1,1,1,0,,
+CLM00885,POL00946,CUST00315,2024-03-26,Vehicle Damage,-110888.07,Submitted,,Vehicle Damage claim for auto insurance,INVALID_CLAIM_AMOUNT,1,0,1,1,1,0,,
+CLM00899,POL02744,CUST01672,2023-12-21,Trip Cancellation,16400.26,Unknown,,Trip Cancellation claim for travel insurance,INVALID_CLAIM_STATUS,1,1,0,1,1,0,,
+CLM00934,POL00042,CUST01642,2023-12-20,Trip Cancellation,-5340.63,Settled,2024-01-06,Trip Cancellation claim for travel insurance,INVALID_CLAIM_AMOUNT,1,0,1,1,1,0,,
+CLM01124,POL01563,CUST01665,2024-07-20,Theft,99084.14,Unknown,,Theft claim for auto insurance,INVALID_CLAIM_STATUS,1,1,0,1,1,0,,
+CLM01194,POL02960,CUST01144,2023-02-28,Hospitalization,379427.11,Settled,2023-02-18,Hospitalization claim for health insurance,INVALID_SETTLEMENT_DATE,1,1,1,0,1,0,,
+CLM01448,POL00289,CUST01394,2025-12-15,Medical Treatment,67513.78,Settled,,Medical Treatment claim for health insurance,MISSING_SETTLEMENT_DATE,1,1,1,1,0,0,,
+CLM01713,POL02119,CUST00224,2024-05-07,Critical Illness,-576127.63,Settled,2024-07-30,Critical Illness claim for life insurance,INVALID_CLAIM_AMOUNT,1,0,1,1,1,0,,
+CLM02150,POL02891,CUST00952,2023-07-31,Trip Cancellation,72658.35,Settled,2023-07-21,Trip Cancellation claim for travel insurance,INVALID_SETTLEMENT_DATE,1,1,1,0,1,0,,
+CLM02264,POL02512,CUST01103,2025-10-08,Hospitalization,-289814.03,Settled,2025-12-21,Hospitalization claim for health insurance,INVALID_CLAIM_AMOUNT,1,0,1,1,1,0,,
+CLM02396,POL00804,CUST00317,2023-02-01,Fire,-19563.3,Settled,2023-03-23,Fire claim for home insurance,INVALID_CLAIM_AMOUNT,1,0,1,1,1,0,,
+CLM02472,POL00797,CUST01870,2024-08-23,Accident,451194.67,Unknown,2024-10-19,Accident claim for auto insurance,INVALID_CLAIM_STATUS,1,1,0,1,1,0,,
+CLM02850,POL01562,CUST00434,2025-01-22,Vehicle Damage,-37121.24,Settled,2025-03-22,Vehicle Damage claim for auto insurance,INVALID_CLAIM_AMOUNT,1,0,1,1,1,0,,
+CLM02851,POL00881,CUST01884,2024-01-19,Vehicle Damage,13204.97,Under Review,2024-01-09,Vehicle Damage claim for auto insurance,INVALID_SETTLEMENT_DATE,1,1,1,0,1,0,,
+CLM03117,POL02262,CUST01877,2025-08-15,Emergency,41799.85,Settled,2025-08-05,Emergency claim for health insurance,INVALID_SETTLEMENT_DATE,1,1,1,0,1,0,,
+CLM03330,POL02645,CUST00058,2024-05-12,Lost Baggage,41690.56,Unknown,2024-06-11,Lost Baggage claim for travel insurance,INVALID_CLAIM_STATUS,1,1,0,1,1,0,,
+CLM03564,POL02485,CUST01766,2025-06-27,Property Damage,-74708.39,Approved,,Property Damage claim for home insurance,INVALID_CLAIM_AMOUNT,1,0,1,1,1,0,,
+CLM03653,POL02250,CUST01094,2023-11-21,Theft,-30548.96,Settled,2024-01-06,Theft claim for home insurance,INVALID_CLAIM_AMOUNT,1,0,1,1,1,0,,
+CLM04037,POL00350,CUST01140,2024-03-28,Property Damage,380508.1,Settled,,Property Damage claim for home insurance,MISSING_SETTLEMENT_DATE,1,1,1,1,0,0,,
+CLM04275,POL00659,CUST00650,2023-06-12,Medical Treatment,509989.87,Unknown,,Medical Treatment claim for health insurance,INVALID_CLAIM_STATUS,1,1,0,1,1,0,,
+CLM04539,POL00085,CUST01297,2024-11-22,Fire,545234.92,Settled,,Fire claim for home insurance,MISSING_SETTLEMENT_DATE,1,1,1,1,0,0,,
+CLM04587,POL00280,CUST01756,2023-10-31,Accident,62147.77,Unknown,,Accident claim for auto insurance,INVALID_CLAIM_STATUS,1,1,0,1,1,0,,
+CLM04638,POL02487,CUST01256,2024-05-07,Accident,244305.66,Settled,,Accident claim for auto insurance,MISSING_SETTLEMENT_DATE,1,1,1,1,0,0,,
+CLM00419,POL01799,CUST00573,2025-02-12,Medical Treatment,111056.69,Settled,2025-02-17,Medical Treatment claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00677,POL01799,CUST00573,2025-03-01,Emergency,139921.84,Rejected,,Emergency claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM01800,POL01799,CUST00573,2025-02-08,Hospitalization,10035.55,Settled,2025-03-19,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM02056,POL01799,CUST00573,2023-05-21,Hospitalization,37105.33,Settled,2023-08-13,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM02367,POL01799,CUST00573,2024-07-08,Medical Treatment,476400.49,Approved,,Medical Treatment claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM01767,POL00798,CUST01315,2023-03-04,Theft,219655.16,Approved,,Theft claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03089,POL00798,CUST01315,2023-06-12,Fire,560072.75,Settled,2023-07-25,Fire claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00404,POL01849,CUST01810,2024-06-05,Theft,25296.79,Under Review,,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03289,POL01849,CUST01810,2025-09-16,Vehicle Damage,329048.55,Settled,2025-10-17,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03291,POL01849,CUST01810,2024-02-09,Accident,191334.65,Approved,,Accident claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03400,POL01849,CUST01810,2023-02-05,Theft,62284.19,Submitted,,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00496,POL02895,CUST00768,2025-08-30,Accident,22024.87,Settled,2025-11-25,Accident claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM02315,POL02895,CUST00768,2025-04-28,Vehicle Damage,18448.5,Submitted,,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00155,POL01405,CUST00202,2023-04-14,Fire,15087.59,Approved,,Fire claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03042,POL01405,CUST00202,2025-06-27,Theft,282812.32,Rejected,,Theft claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00796,POL00348,CUST01321,2023-04-14,Vehicle Damage,278030.44,Submitted,,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM01088,POL00348,CUST01321,2024-11-13,Accident,468040.12,Settled,2024-12-14,Accident claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM01195,POL00348,CUST01321,2023-01-27,Theft,310548.41,Settled,2023-04-03,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00728,,CUST00354,2024-02-18,Death Benefit,135764.49,Submitted,,Death Benefit claim for life insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM01468,,CUST00261,2023-09-25,Property Damage,24726.07,Settled,2023-12-09,Property Damage claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM02022,,CUST01800,2024-10-18,Emergency,364424.25,Submitted,,Emergency claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM02403,,CUST01754,2023-07-08,Hospitalization,341879.67,Settled,2023-10-02,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM02435,,CUST01672,2023-06-20,Theft,130581.25,Approved,,Theft claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03928,,CUST01593,2024-08-21,Vehicle Damage,446337.67,Settled,2024-10-24,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM04116,,CUST01994,2024-09-09,Accident,241550.87,Rejected,,Accident claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM04426,,CUST01275,2025-04-09,Property Damage,547840.87,Settled,2025-05-03,Property Damage claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM04008,POL00239,CUST00207,2025-10-20,Medical Treatment,13717.64,Under Review,,Medical Treatment claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00482,POL02669,CUST01049,2024-07-20,Vehicle Damage,170796.1,Settled,2024-09-09,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00616,POL02669,CUST01049,2023-01-10,Accident,46762.18,Settled,2023-01-31,Accident claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03223,POL02669,CUST01049,2025-06-04,Vehicle Damage,214745.33,Settled,2025-07-21,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM04343,POL02669,CUST01049,2023-01-14,Vehicle Damage,495613.32,Settled,2023-03-17,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00670,POL01533,CUST01659,2024-11-29,Accident,424150.07,Under Review,,Accident claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00810,POL01533,CUST01659,2025-04-10,Theft,99400.14,Settled,2025-04-27,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00820,POL01533,CUST01659,2023-01-02,Theft,51617.53,Settled,2023-02-16,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03344,POL01533,CUST01659,2025-01-16,Theft,10506.62,Approved,,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM01390,POL00891,CUST00134,2024-04-19,Emergency,245061.51,Settled,2024-05-20,Emergency claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM02685,POL00891,CUST00134,2025-06-24,Emergency,61973.24,Under Review,,Emergency claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM04779,POL00891,CUST00134,2025-09-13,Medical Treatment,127535.84,Settled,2025-11-20,Medical Treatment claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03123,POL01527,CUST01410,2023-08-18,Lost Baggage,15017.7,Submitted,,Lost Baggage claim for travel insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03177,POL01527,CUST01410,2025-07-03,Medical Emergency,10176.47,Settled,2025-09-18,Medical Emergency claim for travel insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03857,POL01527,CUST01410,2025-12-08,Trip Cancellation,27800.26,Under Review,,Trip Cancellation claim for travel insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM04800,POL01480,CUST00386,2024-09-05,Theft,219670.26,Approved,,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM04972,POL01480,CUST00386,2025-06-07,Vehicle Damage,357793.98,Under Review,,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03875,POL00105,CUST00192,2023-03-16,Vehicle Damage,33554.1,Approved,,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM01190,POL01299,CUST01151,2024-12-17,Accident,52712.12,Under Review,,Accident claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM04298,POL01299,CUST01151,2025-11-27,Theft,199194.58,Settled,2025-12-31,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM04918,POL01299,CUST01151,2025-03-10,Theft,110508.42,Settled,2025-04-08,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM01026,POL02828,CUST00917,2023-12-11,Medical Emergency,88923.83,Settled,2024-01-19,Medical Emergency claim for travel insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM01792,POL02828,CUST00917,2025-04-13,Medical Emergency,19957.26,Settled,2025-07-04,Medical Emergency claim for travel insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00422,POL02336,CUST01214,2023-10-01,Death Benefit,201053.14,Settled,2023-10-11,Death Benefit claim for life insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM04906,POL00777,CUST00202,2025-12-08,Hospitalization,89548.92,Settled,2025-12-30,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00619,POL00564,CUST00609,2025-07-28,Medical Treatment,432117.26,Settled,2025-08-05,Medical Treatment claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM01376,POL01101,CUST01804,2024-02-12,Theft,155668.53,Settled,2024-03-26,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00324,POL00410,CUST01215,2023-12-12,Vehicle Damage,196532.32,Approved,,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03869,POL00410,CUST01215,2023-09-18,Accident,10258.47,Settled,2023-10-27,Accident claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00216,POL02917,CUST01534,2024-02-12,Emergency,10011.26,Rejected,,Emergency claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM04154,POL02917,CUST01534,2025-12-12,Hospitalization,296729.11,Rejected,,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00649,POL02781,CUST00651,2023-06-14,Theft,154552.06,Settled,2023-08-11,Theft claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03492,POL02781,CUST00651,2025-01-28,Fire,24768.64,Rejected,,Fire claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM01729,POL02857,CUST00202,2024-10-16,Theft,222083.98,Settled,2024-12-22,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00763,POL00677,CUST00682,2023-09-18,Trip Cancellation,53686.44,Settled,2023-10-24,Trip Cancellation claim for travel insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM04791,POL00677,CUST00682,2025-05-13,Trip Cancellation,6323.93,Settled,2025-06-29,Trip Cancellation claim for travel insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM01607,POL01973,CUST00522,2023-08-24,Accident,33182.17,Under Review,,Accident claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00485,POL00517,CUST00562,2025-02-24,Theft,77417.3,Approved,,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00036,POL01925,CUST00783,2024-07-29,Hospitalization,232651.11,Settled,2024-09-29,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00438,POL01925,CUST00783,2024-08-13,Emergency,48611.28,Settled,2024-10-18,Emergency claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM01378,POL01925,CUST00783,2025-04-16,Medical Treatment,128751.03,Settled,2025-06-01,Medical Treatment claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM01623,POL01925,CUST00783,2024-09-14,Emergency,149471.51,Settled,2024-12-13,Emergency claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00579,POL02364,CUST01159,2024-04-14,Property Damage,223884.25,Under Review,,Property Damage claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM04064,POL00253,CUST00254,2023-07-05,Critical Illness,729578.81,Settled,2023-10-03,Critical Illness claim for life insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM04091,POL00253,CUST00254,2025-09-19,Critical Illness,900302.49,Settled,2025-12-13,Critical Illness claim for life insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM01292,POL01608,CUST01366,2023-07-15,Fire,210307.89,Settled,2023-09-05,Fire claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03276,POL01608,CUST01366,2023-01-26,Property Damage,111152.45,Settled,2023-02-27,Property Damage claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03528,POL01608,CUST01366,2023-01-21,Property Damage,42688.88,Settled,2023-04-14,Property Damage claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM01771,POL01368,CUST01472,2023-07-16,Trip Cancellation,23652.86,Approved,,Trip Cancellation claim for travel insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM01529,POL00126,CUST01810,2023-09-15,Trip Cancellation,102854.88,Approved,,Trip Cancellation claim for travel insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00110,POL02952,CUST00614,2024-01-19,Theft,421464.74,Rejected,,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00979,POL02952,CUST00614,2025-03-31,Vehicle Damage,11398.75,Settled,2025-05-17,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM04186,POL02952,CUST00614,2023-12-24,Accident,57374.79,Settled,2024-03-08,Accident claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM02493,POL02071,CUST01611,2024-10-05,Hospitalization,11242.45,Settled,2024-10-28,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03586,POL02071,CUST01611,2025-02-13,Medical Treatment,12702.83,Under Review,,Medical Treatment claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03303,POL02530,CUST00939,2023-09-25,Hospitalization,86892.17,Submitted,,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM01363,POL01529,CUST00996,2023-02-11,Medical Treatment,373227.73,Approved,,Medical Treatment claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM01291,POL02461,CUST00651,2024-07-07,Vehicle Damage,467628.81,Settled,2024-08-20,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03952,POL00472,CUST00207,2023-03-14,Theft,357696.92,Settled,2023-05-08,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM04489,POL02674,CUST00081,2024-10-26,Death Benefit,856544.99,Submitted,,Death Benefit claim for life insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM02765,POL00215,CUST00774,2023-05-21,Theft,89788.97,Approved,,Theft claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM01909,POL01690,CUST00202,2025-01-11,Property Damage,376557.24,Submitted,,Property Damage claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00136,POL00765,CUST00958,2024-10-08,Theft,14604.06,Submitted,,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM01375,POL00765,CUST00958,2023-01-22,Accident,376494.19,Settled,2023-02-25,Accident claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM04206,POL00765,CUST00958,2025-12-20,Vehicle Damage,24459.72,Approved,,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM01279,POL02135,CUST01805,2024-03-06,Lost Baggage,106181.03,Approved,,Lost Baggage claim for travel insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM01904,POL02135,CUST01805,2024-08-07,Trip Cancellation,16776.08,Approved,,Trip Cancellation claim for travel insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03590,POL00496,CUST01347,2023-03-27,Accident,289827.54,Settled,2023-04-02,Accident claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM01840,POL00734,CUST00786,2024-11-06,Trip Cancellation,54649.78,Settled,2024-12-21,Trip Cancellation claim for travel insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM02232,POL00521,CUST00909,2023-07-13,Emergency,163344.21,Settled,2023-09-09,Emergency claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03035,POL00521,CUST00909,2025-04-26,Hospitalization,20187.67,Under Review,,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM04588,POL00521,CUST00909,2023-04-05,Emergency,593140.68,Settled,2023-05-29,Emergency claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM01755,POL02331,CUST00643,2023-04-08,Property Damage,45152.12,Submitted,,Property Damage claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM02577,POL02331,CUST00643,2024-11-08,Fire,261472.95,Approved,,Fire claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03805,POL02331,CUST00643,2024-08-02,Fire,460993.78,Settled,2024-10-11,Fire claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03845,POL02331,CUST00643,2024-10-24,Theft,216109.44,Settled,2024-10-30,Theft claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM04890,POL02331,CUST00643,2025-01-24,Property Damage,31904.82,Settled,2025-03-30,Property Damage claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM04714,POL02431,CUST00522,2025-07-26,Death Benefit,104468.96,Settled,2025-08-25,Death Benefit claim for life insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03108,POL00730,CUST00996,2025-02-27,Fire,523191.53,Settled,2025-04-23,Fire claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03159,POL00730,CUST00996,2024-03-10,Theft,530048.9,Settled,2024-05-19,Theft claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03504,POL00730,CUST00996,2025-09-15,Fire,127560.58,Settled,2025-09-21,Fire claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00313,POL02868,CUST00786,2025-12-31,Accident,10452.74,Settled,2025-12-31,Accident claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM02585,POL02868,CUST00786,2023-11-10,Theft,20664.22,Settled,2023-12-31,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03347,POL01160,CUST00879,2023-10-29,Hospitalization,13543.34,Settled,2023-12-06,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM04486,POL01369,CUST00835,2024-01-22,Vehicle Damage,233696.25,Settled,2024-03-12,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM01172,POL00352,CUST00249,2023-07-21,Trip Cancellation,28973.05,Settled,2023-10-10,Trip Cancellation claim for travel insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM04974,POL00352,CUST00249,2023-02-25,Trip Cancellation,137165.6,Settled,2023-04-24,Trip Cancellation claim for travel insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM01181,POL02936,CUST01802,2025-02-19,Emergency,200670.51,Rejected,,Emergency claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03085,POL02936,CUST01802,2023-04-15,Medical Treatment,327221.67,Submitted,,Medical Treatment claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03488,POL00648,CUST01914,2024-01-27,Vehicle Damage,115077.4,Under Review,,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03864,POL00320,CUST01293,2023-07-17,Hospitalization,10304.01,Settled,2023-10-09,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM02736,POL01082,CUST01810,2023-12-24,Medical Treatment,11188.59,Settled,2024-01-11,Medical Treatment claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM04153,POL01082,CUST01810,2025-10-27,Emergency,12250.36,Settled,2025-12-31,Emergency claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM02092,POL00149,CUST01239,2023-03-04,Medical Treatment,77262.54,Settled,2023-05-10,Medical Treatment claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00285,POL00494,CUST00260,2023-10-17,Hospitalization,34801.9,Settled,2023-12-30,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00263,POL02612,CUST00926,2025-08-27,Medical Emergency,42175.06,Rejected,,Medical Emergency claim for travel insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00124,POL00382,CUST00829,2023-11-06,Hospitalization,168672.12,Approved,,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM02608,POL00382,CUST00829,2024-04-28,Emergency,195365.31,Rejected,,Emergency claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM02133,POL02288,CUST00386,2025-04-23,Vehicle Damage,316367.22,Settled,2025-04-30,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM04699,POL02288,CUST00386,2025-04-24,Theft,483439.64,Submitted,,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00743,POL00957,CUST00770,2024-09-06,Medical Treatment,16691.34,Approved,,Medical Treatment claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM04701,POL01485,CUST01611,2023-04-17,Lost Baggage,126110.07,Under Review,,Lost Baggage claim for travel insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00529,POL00557,CUST01840,2025-10-07,Vehicle Damage,32969.55,Submitted,,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03569,POL00557,CUST01840,2024-06-17,Theft,338432.71,Under Review,,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM01789,POL00823,CUST00202,2023-09-26,Hospitalization,228929.18,Settled,2023-11-17,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00666,POL01229,CUST00386,2024-06-15,Theft,68180.2,Settled,2024-08-23,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM01465,POL01229,CUST00386,2025-07-31,Accident,14483.33,Submitted,,Accident claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM01483,POL01229,CUST00386,2024-12-02,Theft,199960.98,Settled,2025-02-08,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM02746,POL01229,CUST00386,2023-09-10,Accident,81324.54,Settled,2023-11-27,Accident claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03865,POL01964,CUST00001,2024-12-08,Hospitalization,64241.11,Settled,2025-02-23,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM04741,POL01964,CUST00001,2024-03-08,Emergency,363047.34,Under Review,,Emergency claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM02499,POL02179,CUST00768,2025-08-29,Medical Emergency,6801.36,Settled,2025-09-09,Medical Emergency claim for travel insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM01820,POL02119,CUST00224,2024-05-25,Critical Illness,570536.36,Settled,2024-06-25,Critical Illness claim for life insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03695,POL02748,CUST00757,2025-10-20,Property Damage,59445.91,Settled,2025-12-04,Property Damage claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00181,POL00582,CUST00651,2025-03-10,Vehicle Damage,12641.97,Settled,2025-04-27,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00861,POL00582,CUST00651,2023-03-06,Theft,10277.07,Settled,2023-04-19,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM02461,POL00582,CUST00651,2023-12-22,Accident,74863.63,Settled,2024-03-08,Accident claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00711,POL99999,CUST01896,2023-06-08,Property Damage,568521.61,Approved,,Property Damage claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00988,POL99999,CUST00164,2024-12-22,Fire,473323.15,Settled,2025-02-18,Fire claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM01001,POL99999,CUST00418,2025-05-12,Hospitalization,282882.19,Settled,2025-07-26,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM02496,POL99999,CUST00058,2025-03-19,Theft,48727.43,Rejected,,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM02652,POL99999,CUST01268,2025-09-30,Emergency,216106.38,Settled,2025-11-09,Emergency claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03837,POL99999,CUST01036,2024-10-17,Hospitalization,529670.85,Settled,2024-12-16,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03978,POL99999,CUST01794,2025-06-21,Theft,117695.06,Submitted,,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM04402,POL99999,CUST01083,2025-06-27,Critical Illness,105127.54,Settled,2025-09-07,Critical Illness claim for life insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM04678,POL99999,CUST00476,2023-06-09,Theft,338310.88,Settled,2023-06-29,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM04968,POL99999,CUST00997,2024-07-21,Theft,196012.35,Submitted,,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00959,POL02994,CUST00614,2024-08-09,Accident,23481.83,Under Review,,Accident claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03612,POL02994,CUST00614,2024-05-02,Vehicle Damage,352426.77,Under Review,,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM04108,POL02994,CUST00614,2024-10-28,Vehicle Damage,421410.77,Submitted,,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM04373,POL02994,CUST00614,2023-09-23,Accident,121404.16,Settled,2023-11-17,Accident claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00170,POL00705,CUST01482,2023-08-29,Emergency,298515.09,Submitted,,Emergency claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM02180,POL00705,CUST01482,2025-12-20,Hospitalization,570973.93,Settled,2025-12-25,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM02210,POL00705,CUST01482,2025-10-15,Emergency,28424.4,Approved,,Emergency claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM02899,POL00705,CUST01482,2025-08-25,Hospitalization,286545.8,Under Review,,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03891,POL00705,CUST01482,2024-07-31,Emergency,45910.38,Submitted,,Emergency claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM04133,POL00705,CUST01482,2025-07-06,Hospitalization,484353.57,Approved,,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03744,POL02982,CUST00760,2024-04-29,Fire,355284.48,Submitted,,Fire claim for home insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM04364,POL02213,CUST01775,2023-07-24,Vehicle Damage,314855.23,Submitted,,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM01519,POL02793,CUST00227,2024-03-10,Vehicle Damage,306492.22,Settled,2024-04-07,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM02025,POL02793,CUST00227,2025-04-06,Theft,10219.72,Settled,2025-06-07,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM01627,POL00692,CUST01186,2023-08-01,Medical Treatment,10055.6,Settled,2023-08-16,Medical Treatment claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM02260,POL02028,CUST01541,2023-02-17,Death Benefit,443934.88,Settled,2023-03-31,Death Benefit claim for life insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00005,POL01289,CUST00439,2024-07-04,Theft,99928.28,Approved,,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM01489,POL01289,CUST00439,2024-08-23,Theft,175508.75,Rejected,,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03498,POL01289,CUST00439,2025-09-22,Vehicle Damage,55335.26,Settled,2025-11-30,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM04813,POL01289,CUST00439,2025-04-15,Theft,269833.48,Settled,2025-04-21,Theft claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00128,POL01827,CUST01472,2023-03-11,Emergency,585618.82,Rejected,,Emergency claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM04606,POL01095,CUST01287,2025-11-06,Trip Cancellation,47586.23,Under Review,,Trip Cancellation claim for travel insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM01417,POL01003,CUST01396,2025-06-28,Hospitalization,274914.21,Submitted,,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM01664,POL01754,CUST01345,2025-02-05,Accident,35653.87,Settled,2025-04-12,Accident claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM02324,POL01754,CUST01345,2024-11-29,Vehicle Damage,100801.19,Settled,2025-02-06,Vehicle Damage claim for auto insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00437,POL02755,CUST01805,2024-12-04,Hospitalization,323212.53,Settled,2025-01-12,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM00788,POL02755,CUST01805,2024-04-25,Medical Treatment,486414.82,Settled,2024-05-27,Medical Treatment claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM02710,POL00733,CUST01991,2024-09-06,Hospitalization,97774.28,Settled,2024-11-30,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM02942,POL00733,CUST01991,2024-06-09,Emergency,398328.7,Settled,2024-07-11,Emergency claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03082,POL00733,CUST01991,2025-10-17,Hospitalization,117166.47,Submitted,,Hospitalization claim for health insurance,INVALID_POLICY_REFERENCE,1,1,1,1,1,1,,
+CLM03313,POL02458,CUST00057,2024-09-01,Theft,336175.17,Settled,2024-11-14,Theft claim for home insurance,CUSTOMER_POLICY_MISMATCH,,,,,,,CUST01215,0
+CLM03536,POL02797,CUST01455,2023-09-15,Emergency,444461.84,Rejected,,Emergency claim for health insurance,CUSTOMER_POLICY_MISMATCH,,,,,,,CUST01321,0
+CLM03755,POL02797,CUST01455,2023-08-13,Emergency,278363.62,Settled,2023-09-27,Emergency claim for health insurance,CUSTOMER_POLICY_MISMATCH,,,,,,,CUST01321,0
+CLM03331,POL01379,CUST99998,2025-12-18,Medical Emergency,90033.15,Approved,,Medical Emergency claim for travel insurance,CUSTOMER_POLICY_MISMATCH,,,,,,,CUST01339,0
+CLM00248,POL01392,CUST00856,2024-12-01,Property Damage,565787.52,Submitted,,Property Damage claim for home insurance,CUSTOMER_POLICY_MISMATCH,,,,,,,CUST01804,0
+CLM00777,POL01392,CUST00856,2023-11-16,Property Damage,541368.55,Submitted,,Property Damage claim for home insurance,CUSTOMER_POLICY_MISMATCH,,,,,,,CUST01804,0
+CLM00841,POL00428,CUST99998,2023-12-11,Trip Cancellation,5026.98,Settled,2024-03-06,Trip Cancellation claim for travel insurance,CUSTOMER_POLICY_MISMATCH,,,,,,,CUST00943,0
+CLM00870,POL00414,CUST99998,2023-01-10,Medical Treatment,591133.03,Submitted,,Medical Treatment claim for health insurance,CUSTOMER_POLICY_MISMATCH,,,,,,,CUST00885,0
+CLM00177,POL00090,CUST99998,2023-01-15,Theft,121679.57,Approved,,Theft claim for auto insurance,CUSTOMER_POLICY_MISMATCH,,,,,,,CUST00560,0
+CLM01979,POL00039,CUST99998,2025-12-05,Accident,66174.68,Submitted,,Accident claim for auto insurance,CUSTOMER_POLICY_MISMATCH,,,,,,,CUST00455,0
+CLM04871,POL02730,CUST99998,2023-11-11,Theft,498951.36,Submitted,,Theft claim for auto insurance,CUSTOMER_POLICY_MISMATCH,,,,,,,CUST00345,0
