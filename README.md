@@ -80,14 +80,17 @@ The Power BI report contains three focused pages:
 ### 1. Executive Overview
 
 Provides a high-level view of customers, policies, premiums, and claims.
+![Executive Overview](screenshots/dashboard_overview.png)
 
 ### 2. Claims Performance & Analysis
 
 Focuses on claim types, regional claim exposure, and claim volume by policy type.
+![Claims Analysis](screenshots/claims_analysis.png)
 
 ### 3. Payments & Policy Analysis
 
 Focuses on premium by policy type, policy status, payment status, and claim settlement performance.
+![Payments & Policy](screenshots/payments_policy.png)
 
 ## Key Results
 
